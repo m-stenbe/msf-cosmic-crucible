@@ -1,0 +1,640 @@
+{
+  "_schema": {
+    "version": "1.0",
+    "description": "Speed mechanic tags per character. Populated manually until MSF API provides ability text for automated extraction.",
+    "mechanic_types": {
+      "speed_bar_fill":           "Character fills own or ally Speed Bar by non-standard means (spawn, passive, on-turn)",
+      "speed_up_buff":            "Character grants Speed Up buff to self or allies",
+      "speed_stat_increase":      "Character increases the Speed stat itself (not bar)",
+      "speed_bar_drain":          "Character drains/reduces enemy Speed Bar",
+      "speed_bar_immune":         "Character cannot have their Speed Bar reduced (conditional or permanent)",
+      "blocks_speed_bar_fill":    "Character prevents enemies from filling Speed Bar by non-standard means",
+      "blocks_speed_up_buff":     "Character prevents enemies from gaining Speed Up buff",
+      "blocks_speed_stat_increase": "Character prevents enemies from increasing their Speed stat"
+    },
+    "inference_rule": "If opponent has blocks_X, any ally with X is flagged as DEGRADED. If your team has blocks_X, any opponent with X is flagged as NEUTRALIZED.",
+    "confidence_levels": {
+      "confirmed": "Verified from official ability text or multiple reliable sources",
+      "likely": "Reported by community guides, not verified from raw ability text",
+      "conditional": "Mechanic only applies under specific conditions (noted in condition field)"
+    }
+  },
+  "characters": [
+    {
+      "character": "KAHHORI",
+      "mechanics": [
+        {
+          "type": "speed_bar_fill",
+          "scope": "self",
+          "trigger": "on_spawn",
+          "value": "200%",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Primary engine value. Completely blocked by any blocks_speed_bar_fill character on opponent team."
+        }
+      ]
+    },
+    {
+      "character": "THE HOOD",
+      "mechanics": [
+        {
+          "type": "blocks_speed_bar_fill",
+          "scope": "all_enemies",
+          "trigger": "passive_spawn",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Blocks non-standard Speed Bar fills. Neutralizes Kahhori spawn fill, Azazel self-fill, Cable ally fill, etc."
+        },
+        {
+          "type": "blocks_speed_up_buff",
+          "scope": "all_enemies",
+          "trigger": "passive_spawn",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Also prevents Charged and other buffs on spawn."
+        }
+      ]
+    },
+    {
+      "character": "PROFESSOR XAVIER",
+      "mechanics": [
+        {
+          "type": "blocks_speed_bar_fill",
+          "scope": "all_characters",
+          "trigger": "passive_on_turn",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Ability text: 'All characters Speed Bar can only be filled or reduced by normal means.' Affects both sides."
+        },
+        {
+          "type": "blocks_speed_up_buff",
+          "scope": "all_enemies",
+          "trigger": "passive_on_turn",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Ability text: 'Enemies cannot gain Taunt, Speed Up, or Defense Up.'"
+        }
+      ]
+    },
+    {
+      "character": "THUNDERSTRIKE",
+      "mechanics": [
+        {
+          "type": "blocks_speed_bar_fill",
+          "scope": "all_enemies",
+          "trigger": "passive_spawn",
+          "condition": "awakened_passive AND blastaar_ally",
+          "game_mode_restriction": "crucible_offense",
+          "confidence": "confirmed",
+          "note": "Enemies cannot fill Speed Bar via non-standard means (abilities, passives) until Thunderstrike takes his first turn. Base Speed Bar progression is unaffected. Conditional on Blastaar being an ally."
+        }
+      ]
+    },
+    {
+      "character": "NIGHT THRASHER",
+      "mechanics": [
+        {
+          "type": "blocks_speed_up_buff",
+          "scope": "all_enemies",
+          "trigger": "until_first_turn",
+          "condition": null,
+          "game_mode_restriction": "crucible_or_battleworld",
+          "confidence": "confirmed",
+          "note": "SOLO plug-and-play — fires without any Daring Warrior allies. DW allies also cannot gain Slow during this window. Counters on_spawn Speed Up buffs (e.g. Hank Pym granting Speed Up to Illuminati). Active window expires when NT takes his first turn."
+        },
+        {
+          "type": "blocks_speed_bar_fill",
+          "scope": "all_enemies_and_allies",
+          "trigger": "until_first_turn",
+          "condition": "3+ Daring Warrior allies required",
+          "game_mode_restriction": "crucible_or_battleworld",
+          "confidence": "confirmed",
+          "note": "TEAM mechanic — requires 3 other Daring Warrior allies (4 total DW on team). Does NOT fire when NT is used as a solo plug-in. Blocks ALL Speed Bar fills and reductions — affects both enemy and ally side equally (DW trade their own speed-bar tricks for the lockdown)."
+        },
+        {
+          "type": "speed_bar_immune",
+          "scope": "daring_warrior_allies",
+          "trigger": "passive_permanent",
+          "condition": "3+ Daring Warrior allies AND crucible_or_battleworld",
+          "game_mode_restriction": "crucible_or_battleworld",
+          "confidence": "confirmed",
+          "note": "DW allies' Speed cannot decrease except by negative effects (Slow). Enemy Speed cannot increase except by positive effects (Speed Up buff). Permanent once 4 DW are on the team."
+        },
+        {
+          "type": "blocks_speed_stat_increase",
+          "scope": "all_enemies",
+          "trigger": "passive_permanent",
+          "condition": "3+ Daring Warrior allies AND crucible_or_battleworld",
+          "game_mode_restriction": "crucible_or_battleworld",
+          "confidence": "confirmed",
+          "note": "Ability text: 'enemies cannot have their Speed increased except by positive effects.' A passive stat boost (e.g. Franklin Richards +50% Speed from Fantastic Son) is NOT a positive effect — it is blocked by this mechanic. Only buff-icon Speed Up is permitted. This is PERMANENT for the match when 4 DW are on the team, not a until_first_turn window."
+        }
+      ]
+    },
+    {
+      "character": "HOWARD THE DUCK",
+      "mechanics": [
+        {
+          "type": "speed_bar_fill",
+          "scope": "self_and_starjammer_allies",
+          "trigger": "on_spawn",
+          "value": "15% + 5% per STARJAMMER ally",
+          "condition": null,
+          "game_mode_restriction": "crucible",
+          "confidence": "confirmed",
+          "note": "Fills Speed Bar for self and all Starjammer allies on spawn in Crucible. With 4 SJ allies: 15% + 20% = 35% fill total. Blockable by blocks_speed_bar_fill characters (The Hood, NT team mechanic, Captain Britain)."
+        },
+        {
+          "type": "blocks_speed_bar_fill",
+          "scope": "all_enemies",
+          "trigger": "before_this_character_takes_turn",
+          "value": "enemies cannot fill or reduce Speed Bar by non-standard means",
+          "condition": "no_exhausted; persists_after_turn if 4+ STARJAMMER allies AND no Exhausted",
+          "game_mode_restriction": "crucible",
+          "confidence": "confirmed",
+          "note": "Without 4+ Starjammer allies: fires only in the window before HTD's own turn (same pattern as Sentry). With 4+ Starjammer allies AND no Exhausted: PERSISTENT lockdown — stays active after his turn. In Room 6 as a solo non-Starjammer insert, persist condition is NOT met."
+        },
+        {
+          "type": "blocks_speed_stat_increase",
+          "scope": "all_enemies",
+          "trigger": "passive_permanent",
+          "value": "enemies' Speed can only be altered by Positive and Negative effects",
+          "condition": "4_starjammer_allies",
+          "game_mode_restriction": "crucible",
+          "confidence": "confirmed",
+          "note": "Only fires with 4+ Starjammer allies. Same mechanic as Lady Bullseye's crit-lock passive Speed restriction and Sentry's stat-scaling block."
+        }
+      ]
+    },
+    {
+      "character": "CAPTAIN BRITAIN",
+      "mechanics": [
+        {
+          "type": "blocks_speed_bar_fill",
+          "scope": "all_enemies",
+          "trigger": "passive",
+          "condition": "illuminati_ally",
+          "game_mode_restriction": "crucible",
+          "confidence": "likely",
+          "note": "Community-reported as key Crucible speed bar denial character. Needs ability text verification."
+        }
+      ]
+    },
+    {
+      "character": "AZAZEL",
+      "mechanics": [
+        {
+          "type": "speed_bar_fill",
+          "scope": "self",
+          "trigger": "on_spawn",
+          "value": "5%",
+          "condition": "hellfire_club_ally",
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Small fill — may not be enough to act before opponents depending on speed stats."
+        },
+        {
+          "type": "speed_bar_drain",
+          "scope": "enemies",
+          "trigger": "ultimate",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Ultimate applies Slow and reduces Speed Bar. Chain attack hits up to 10 targets, bypasses Stealth. NOTE: Slow is blocked by Lilandra (4+ SJ allies in Crucible). The Speed Bar drain from the Ultimate is separate from the Drain stat (see passive entry in passives.json)."
+        },
+        {
+          "type": "speed_bar_drain",
+          "scope": "all_enemies_hit",
+          "trigger": "passive_stat_on_every_attack",
+          "value": "+15% Drain stat to self and all HELLFIRE CLUB and ACCURSED allies",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "DRAIN STAT — passive, applies on every attack (basic, special, ultimate) from Azazel and all HFC/Accursed allies. 15% Speed Bar drained per hit from the target. NOT a debuff — does not go through Focus/Resistance check. Drains even through Charged (+1,000% Resistance). This is NOT a pre-emptive AOE sweep — it is distributed per hit across the fight. The spawn fill (5%) does not make Azazel 'go first' — turn order is Speed-stat based."
+        }
+      ]
+    },
+    {
+      "character": "SEBASTIAN SHAW",
+      "mechanics": [
+        {
+          "type": "speed_bar_immune",
+          "scope": "self",
+          "trigger": "passive_while_charged",
+          "condition": "has_charged",
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "While Charged: immune to Speed Bar reduction, Exposed, Vulnerable, Heal Block. Up to 80% DR. Strip Charged before focusing."
+        }
+      ]
+    },
+    {
+      "character": "BLASTAAR",
+      "mechanics": [
+        {
+          "type": "speed_bar_fill",
+          "scope": "self",
+          "trigger": "passive_assist_on_ally_basic",
+          "value": "30% per non-summoned ally basic (CCO)",
+          "condition": null,
+          "game_mode_restriction": "crucible_offense",
+          "confidence": "confirmed",
+          "note": "This fill is part of a full PASSIVE ASSIST — when any non-summoned ally uses Basic, Blastaar attacks the primary target for 175% + 20% Piercing, clears own negatives, gains Bomb-Burst, handles Safeguard/clear on target, AND fills 30% Speed Bar. The +30% fill does NOT require Bomb-Burst — it fires from the passive itself. Bomb-Burst condition was incorrect. NOTE: has_bomb_burst is only required for the Speed Bar IMMUNE mechanic and the Speed bonus below."
+        },
+        {
+          "type": "speed_bar_immune",
+          "scope": "self",
+          "trigger": "passive",
+          "condition": "has_bomb_burst",
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Speed Bar cannot be reduced while holding any Bomb Burst. Also gains +20% Speed per Bomb Burst in CCO. Removed incorrect 'awakened_passive' requirement — this is stated directly in the base passive text."
+        },
+        {
+          "type": "blocks_speed_up_buff",
+          "scope": "self",
+          "trigger": "passive",
+          "condition": "has_bomb_burst",
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "While holding Bomb-Burst, Blastaar CANNOT gain Speed Up or Slow (both are explicitly blocked). This is a self-restriction — not a counter to enemies. Means: Speed Up buffs from allies (e.g. Kang, Scientist Supreme) do NOT apply to Blastaar while he holds Bomb-Burst. Plan team Speed Up mechanics around this."
+        }
+      ]
+    },
+    {
+      "character": "SCIENTIST SUPREME",
+      "mechanics": [
+        {
+          "type": "speed_bar_fill",
+          "scope": "self",
+          "trigger": "on_spawn",
+          "value": "50%",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": null
+        },
+        {
+          "type": "speed_up_buff",
+          "scope": "orchis_allies",
+          "trigger": "special",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Special grants Speed Up to Orchis allies."
+        }
+      ]
+    },
+    {
+      "character": "KANG THE CONQUEROR",
+      "mechanics": [
+        {
+          "type": "speed_up_buff",
+          "scope": "self",
+          "trigger": "on_spawn",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Starts with Speed Up. Passive also fills ally Speed Bars and clears enemy Speed Up."
+        },
+        {
+          "type": "speed_bar_drain",
+          "scope": "all_enemies",
+          "trigger": "ultimate",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Ultimate reduces enemy Speed Bars."
+        },
+        {
+          "type": "speed_bar_fill",
+          "scope": "masters_of_evil_allies",
+          "trigger": "passive",
+          "condition": "enemy_gains_speed_up",
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Fills ally Speed Bars when enemies gain Speed Up — reactive mechanic."
+        }
+      ]
+    },
+    {
+      "character": "ULTRON",
+      "mechanics": [
+        {
+          "type": "speed_bar_fill",
+          "scope": "self",
+          "trigger": "on_spawn",
+          "value": "15%",
+          "condition": "masters_of_evil_ally",
+          "game_mode_restriction": "crucible",
+          "confidence": "confirmed",
+          "note": "Passive T4 in CCO grants +15% Speed Bar and +50% Armor to self and Masters of Evil."
+        }
+      ]
+    },
+    {
+      "character": "CABLE",
+      "mechanics": [
+        {
+          "type": "speed_bar_fill",
+          "scope": "self_and_all_allies",
+          "trigger": "on_spawn",
+          "value": "5%",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Small fill to whole team. Situationally relevant if opponent has blocks_speed_bar_fill."
+        }
+      ]
+    },
+    {
+      "character": "DEATHPOOL",
+      "mechanics": [
+        {
+          "type": "speed_bar_fill",
+          "scope": "self",
+          "trigger": "on_spawn",
+          "value": "10% + 5% per Mystic ally",
+          "condition": null,
+          "game_mode_restriction": "raids",
+          "confidence": "confirmed",
+          "note": "Raids-specific spawn fill. Less relevant in Crucible."
+        }
+      ]
+    },
+    {
+      "character": "GAMBIT",
+      "mechanics": [
+        {
+          "type": "speed_bar_fill",
+          "scope": "self",
+          "trigger": "passive_on_enemy_turn",
+          "value": "20%",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Fills Speed Bar 20% at end of any enemy turn via passive out-of-turn attack. Not a spawn fill — harder to block."
+        }
+      ]
+    },
+    {
+      "character": "IRONHEART",
+      "mechanics": [
+        {
+          "type": "speed_bar_drain",
+          "scope": "primary_and_adjacent",
+          "trigger": "special",
+          "value": "20%",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Special reduces Speed Bar of primary and adjacent targets by 20%."
+        }
+      ]
+    },
+    {
+      "character": "ARCHANGEL",
+      "mechanics": [
+        {
+          "type": "speed_bar_drain",
+          "scope": "all_enemies",
+          "trigger": "passive",
+          "value": "10%",
+          "condition": "awakened",
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Awakened passive reduces all enemies Speed Bar by 10%."
+        }
+      ]
+    },
+    {
+      "character": "FRANKLIN RICHARDS",
+      "mechanics": [
+        {
+          "type": "speed_stat_increase",
+          "scope": "self_and_ff_mcu_allies",
+          "trigger": "passive_pre_first_turn",
+          "speed_pct": 0.50,
+          "condition": "2_or_more_FantasticFourMCU_allies",
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Fantastic Son: +50% Speed stat to self and all FF(MCU) allies before their first turn. Stat increase NOT a buff -- cannot be blocked by blocks_speed_up_buff. Franklin 131->196, IW 129->193, HT 127->190. Sourced from passives.json spawn_stat_boost entry."
+        },
+        {
+          "type": "blocks_speed_stat_increase",
+          "scope": "enemies",
+          "trigger": "passive_permanent",
+          "condition": "2_or_more_FantasticFourMCU_allies",
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Fantastic Son: enemies cannot have Speed increased by passive abilities. Blocks Odin Charged speed bonus. Does NOT block Speed Up buffs."
+        }
+      ]
+    },
+    {
+      "character": "KESTREL (ZOMBIE)",
+      "mechanics": [
+        {
+          "type": "blocks_speed_stat_increase",
+          "scope": "enemies",
+          "trigger": "passive",
+          "condition": "has_charged",
+          "game_mode_restriction": null,
+          "confidence": "likely",
+          "note": "Community-reported. Kestrel while Charged blocks certain enemy mechanics. Needs verification."
+        }
+      ]
+    },
+    {
+      "character": "APOCALYPSE",
+      "mechanics": [
+        {
+          "type": "speed_bar_immune",
+          "scope": "self_and_horseman_allies",
+          "trigger": "passive",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Ability text: 'Speed of this character and each HORSEMAN ally can only be reduced by Slow.' Immune to Speed Bar reduction from non-Slow sources."
+        }
+      ]
+    },
+    {
+      "character": "TITANIA",
+      "mechanics": [
+        {
+          "type": "speed_bar_fill",
+          "scope": "self",
+          "trigger": "on_spawn",
+          "condition": "masters_of_evil_ally",
+          "game_mode_restriction": "crucible",
+          "confidence": "likely",
+          "note": "Community-reported spawn Speed Bar increase in CCO. Needs ability text verification."
+        }
+      ]
+    },
+    {
+      "character": "NIGHTCRAWLER",
+      "mechanics": [
+        {
+          "type": "speed_up_buff",
+          "scope": "allies",
+          "trigger": "passive_or_ability",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "likely",
+          "note": "Community-reported. Known for Speed Up application to allies. Needs ability text verification."
+        }
+      ]
+    },
+    {
+      "character": "HANK PYM",
+      "mechanics": [
+        {
+          "type": "speed_up_buff",
+          "scope": "allies",
+          "trigger": "passive_or_ability",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "likely",
+          "note": "Community-reported. Known for Speed Up application. Needs ability text verification."
+        }
+      ]
+    },
+    {
+      "character": "IRON PATRIOT",
+      "mechanics": [
+        {
+          "type": "vulnerable_on_spawn",
+          "scope": "all_enemies",
+          "trigger": "on_spawn",
+          "value": "1 stack",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Applies 1 Vulnerable to all 5 enemies on spawn. Kit-specific cap: max 3 stacks (30% damage increase) per IP's passive — not the global 5-stack cap. Confirmed live in Brimstone vs Illuminati."
+        },
+        {
+          "type": "damage_bonus_villain",
+          "scope": "villain_allies",
+          "trigger": "passive_permanent",
+          "value": "+50% Damage",
+          "condition": "target_ally_must_be_villain",
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "VILLAIN allies only. Hero allies (e.g. Daimon Hellstrom) are explicitly excluded. Always verify Hero/Villain trait before applying this bonus."
+        }
+      ]
+    },
+    {
+      "character": "STRANGE (HEARTLESS)",
+      "mechanics": [
+        {
+          "type": "crit_chance_bonus",
+          "scope": "brimstone_allies",
+          "trigger": "passive_permanent",
+          "value": "+50% Crit Chance",
+          "condition": "target_ally_must_be_brimstone",
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "BRIMSTONE allies only. Non-Brimstone teammates (Yo-Yo, Night Thrasher, Iron Patriot) receive no benefit. Confirmed live: Daimon reaches 95% effective crit chance."
+        },
+        {
+          "type": "crit_damage_bonus",
+          "scope": "brimstone_allies",
+          "trigger": "passive_permanent",
+          "value": "+50 Crit Damage (additive to CSV stat)",
+          "condition": "target_ally_must_be_brimstone",
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Additive +50 to Crit Damage CSV stat. Daimon base 170 + 50 = 220 (2.20×). Live validated: 21,800,000 ÷ 9,935,121 = 2.194× confirms 2.2× multiplier."
+        }
+      ]
+    },
+    {
+      "character": "ECLIPSE",
+      "mechanics": [
+        {
+          "type": "speed_up_buff",
+          "scope": "self_and_daring_warrior_allies",
+          "trigger": "on_special",
+          "value": "no_speed_up — Eclipse herself does not grant Speed Up. Note for reference: Speedball Special grants Speed Up to DW allies.",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Eclipse has no speed mechanic. Her value is spawn attack + moon cycle + No Revive passive. SPD 128 — fastest DW member. Noted here to prevent false positive matches in speed analysis. Speed Up for the DW team comes from Speedball Special, not Eclipse."
+        }
+      ]
+    },
+    {
+      "character": "SPEEDBALL",
+      "mechanics": [
+        {
+          "type": "speed_up_buff",
+          "scope": "self_and_daring_warrior_allies",
+          "trigger": "on_special",
+          "value": "Speed Up 2 turns to self and all DW allies",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Speedball Special (Bouncing Blitz) grants Speed Up to all DW allies. Fires after NT's speed block window expires (NT's block ends when NT takes his first turn). Speed Up is a buff — blockable by blocks_speed_up_buff if any opponent carries that mechanic."
+        }
+      ]
+    },
+    {
+      "character": "ODIN",
+      "mechanics": [
+        {
+          "type": "speed_stat_increase",
+          "scope": "self",
+          "trigger": "while_charged",
+          "value": "+100% Speed stat while Charged",
+          "condition": "has_charged_stacks",
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Odin Special (Turn 1, cost 8) grants +5 Charged → immediate +100% Speed on subsequent turns. Base SPD 128 → effective SPD 256 while Charged. This is a stat increase (not a Speed Up buff) — cannot be blocked by blocks_speed_up_buff. Speed Bar cannot be reduced (passive). Speed can only be lowered by Slow debuff."
+        },
+        {
+          "type": "speed_bar_immune",
+          "scope": "self",
+          "trigger": "passive_permanent",
+          "value": "Speed Bar cannot be reduced",
+          "condition": null,
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Permanent passive — Odin's Speed Bar is immune to reduction. Only Slow debuff can reduce his effective speed."
+        }
+      ]
+    },
+    {
+      "character": "ANNIHILUS",
+      "mechanics": [
+        {
+          "type": "blocks_speed_stat_increase",
+          "scope": "enemies",
+          "trigger": "passive_permanent",
+          "value": null,
+          "condition": "passive_sourced_only",
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Passive text: 'Enemies cannot have their Max Health or Speed increased through Passive Abilities.' Blocks passive-sourced speed stat increases on all enemies (e.g. Odin's Charged speed bonus, Franklin Richards). Does NOT block Speed increases granted by active abilities."
+        },
+        {
+          "type": "speed_bar_immune",
+          "scope": "self",
+          "trigger": "passive_permanent",
+          "value": "immune to passive-sourced blocks_speed_bar_fill",
+          "condition": "immune_to_passive_blocks_speed_bar_fill",
+          "game_mode_restriction": null,
+          "confidence": "confirmed",
+          "note": "Passive text: 'This character cannot have their Speed Bar fill prevented through Passive Abilities.' Annihilus ignores passive-sourced blocks_speed_bar_fill (e.g. Night Thrasher's until_first_turn block, The Hood's block). If an ability directly prevents Speed Bar fill, that still applies. Conflict inference: DEGRADED status from passive-sourced blockers does not apply to this character."
+        }
+      ]
+    }
+  ]
+}
