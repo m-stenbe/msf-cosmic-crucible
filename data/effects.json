@@ -1,0 +1,514 @@
+{
+  "_schema": {
+    "version": "1.0",
+    "description": "MSF buff/debuff definitions with mechanical properties for damage calculations and conflict inference.",
+    "expire_types": {
+      "End of Turn":    "Expires at the end of the affected character's turn",
+      "Start of Turn":  "Expires at the start of the affected character's turn (acts for one full turn)",
+      "On Counter":     "Consumed when the counterattack fires",
+      "On Block":       "Consumed when the block fires (including Minor Deflect reduced-block)",
+      "On Evade":       "Consumed when the dodge fires",
+      "On Death Proof":  "Consumed the moment it prevents a lethal hit",
+    "End of Any Turn": "Expires at the end of any character's turn (not just the bearer's)",
+    "On Never Expire": "Permanent — does not expire on its own. Removed only by specific cleanse abilities or conditions."
+    },
+    "notes": [
+      "Defense Up/Down applies to ALL incoming damage including piercing (confirmed live — Example 3 in CLAUDE.md).",
+      "Armor mitigation is separate from Defense Up. Piercing bypasses armor only, not Defense Up.",
+      "Speed Up is a buff (+50% Speed stat). Blocks: blocks_speed_up_buff. NOT the same as Speed Bar fill.",
+      "Safeguard prevents positive effects from being cleared or flipped. Cannot be copied or spread.",
+      "Immunity prevents additional negative effects — does not remove existing ones.",
+      "Vulnerable (negative) stacks max at 5; each stack = +10% damage taken. Applied ON CRIT via ISO-8.",
+      "Max HP damage is TRUE DAMAGE — not reduced by Defense Up, Defense Down, Block, Armor, or any other damage modifier. It deals a flat % of the target's Max HP regardless of any defensive state. Characters with Max HP damage: Mephisto (basic), Quasar (basic), Blastaar (special). Confirmed by user."
+    ]
+  },
+
+  "positive": [
+    {
+      "name": "Counterattack",
+      "description": "Counterattack upon being attacked by an enemy.",
+      "expires": "On Counter",
+      "opposite": "Bleed",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "counterattack",
+      "blocks_tag": null
+    },
+    {
+      "name": "Deathproof",
+      "description": "Attacks that would defeat this character instead reduce Health to 1.",
+      "expires": "On Death Proof",
+      "opposite": "Bleed",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "deathproof",
+      "blocks_tag": null,
+      "notes": "Counter: strip Deathproof before dealing lethal damage. Abilities that ignore Deathproof are rare."
+    },
+    {
+      "name": "Immunity",
+      "description": "Additional negative effects cannot be applied to this character.",
+      "expires": "End of Turn",
+      "opposite": "Disrupted",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "immunity",
+      "blocks_tag": "debuff_application",
+      "notes": "Does not remove existing debuffs. Prevents new ones from landing. Disrupted removes Immunity."
+    },
+    {
+      "name": "Defense Up",
+      "description": "Decrease incoming damage by 50%. Increase Resistance by 50%.",
+      "expires": "End of Turn",
+      "opposite": "Defense Down",
+      "damage_modifier": {
+        "incoming_damage_multiplier": 0.50,
+        "applies_to": "all",
+        "piercing_exempt": false,
+        "max_hp_damage_exempt": true,
+        "note": "Applies to ALL damage types including piercing. Piercing bypasses armor only, not this buff. EXCEPTION: Max HP damage (e.g. Mephisto basic, Quasar basic, Blastaar special) is true damage — Defense Up does NOT reduce it."
+      },
+      "stat_modifier": {
+        "Resistance": "+50%"
+      },
+      "mechanic_tag": "defense_up",
+      "blocks_tag": null
+    },
+    {
+      "name": "Minor Defense Up",
+      "description": "Decrease incoming damage by 25%. Increase Resistance by 25%.",
+      "expires": "End of Turn",
+      "opposite": "Minor Defense Down",
+      "damage_modifier": {
+        "incoming_damage_multiplier": 0.75,
+        "applies_to": "all",
+        "piercing_exempt": false
+      },
+      "stat_modifier": {
+        "Resistance": "+25%"
+      },
+      "mechanic_tag": "minor_defense_up",
+      "blocks_tag": null
+    },
+    {
+      "name": "Offense Up",
+      "description": "Increase outgoing damage by 50%. Increase Focus by 50%.",
+      "expires": "End of Turn",
+      "opposite": "Offense Down",
+      "damage_modifier": {
+        "outgoing_damage_multiplier": 1.50,
+        "applies_to": "all",
+        "note": "Multiplicative with other damage modifiers in the standard formula."
+      },
+      "stat_modifier": {
+        "Focus": "+50%"
+      },
+      "mechanic_tag": "offense_up",
+      "blocks_tag": null
+    },
+    {
+      "name": "Minor Offense Up",
+      "description": "Increase outgoing damage by 25%. Increase Focus by 25%.",
+      "expires": "End of Turn",
+      "opposite": "Minor Offense Down",
+      "damage_modifier": {
+        "outgoing_damage_multiplier": 1.25,
+        "applies_to": "all"
+      },
+      "stat_modifier": {
+        "Focus": "+25%"
+      },
+      "mechanic_tag": "minor_offense_up",
+      "blocks_tag": null
+    },
+    {
+      "name": "Speed Up",
+      "description": "Increase Speed by 50%.",
+      "expires": "End of Turn",
+      "opposite": "Slow",
+      "damage_modifier": null,
+      "stat_modifier": {
+        "Speed": "+50%",
+        "note": "Applied to base Speed stat. A character with SPD 120 under Speed Up acts at effective SPD 180."
+      },
+      "mechanic_tag": "speed_up_buff",
+      "blocks_tag": null,
+      "notes": "Blocked by blocks_speed_up_buff. NOT the same mechanic as Speed Bar fill (blocked separately)."
+    },
+    {
+      "name": "Deflect",
+      "description": "Block the next attack.",
+      "expires": "On Block",
+      "opposite": "Bleed",
+      "damage_modifier": {
+        "note": "Full block — damage reduced by Block Amount stat."
+      },
+      "stat_modifier": null,
+      "mechanic_tag": "deflect",
+      "blocks_tag": null
+    },
+    {
+      "name": "Minor Deflect",
+      "description": "Block the next attack with reduced effect.",
+      "expires": "On Block",
+      "opposite": "Minor Bleed",
+      "damage_modifier": {
+        "note": "Partial block — damage reduced by a fraction of Block Amount stat."
+      },
+      "stat_modifier": null,
+      "mechanic_tag": "minor_deflect",
+      "blocks_tag": null
+    },
+    {
+      "name": "Evade",
+      "description": "Dodge the next attack.",
+      "expires": "On Evade",
+      "opposite": "Bleed",
+      "damage_modifier": {
+        "note": "Full dodge — attack misses entirely. Unavoidable attacks bypass Evade."
+      },
+      "stat_modifier": null,
+      "mechanic_tag": "evade",
+      "blocks_tag": null,
+      "notes": "Abilities marked Unavoidable bypass Evade. Yo-Yo Flurry is Unavoidable."
+    },
+    {
+      "name": "Regeneration",
+      "description": "Heal by 10% of the source character's Max Health each turn.",
+      "expires": "Start of Turn",
+      "opposite": "Bleed",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "regeneration",
+      "heal_per_turn": "10% source Max HP",
+      "blocks_tag": null,
+      "notes": "Based on SOURCE character's MaxHP (the one who applied it), not the recipient's."
+    },
+    {
+      "name": "Minor Regeneration",
+      "description": "Heal by 5% of the source character's Max Health each turn.",
+      "expires": "Start of Turn",
+      "opposite": "Minor Bleed",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "minor_regeneration",
+      "heal_per_turn": "5% source Max HP",
+      "blocks_tag": null
+    },
+    {
+      "name": "Safeguard",
+      "description": "Positive effects cannot be cleared or flipped. This effect cannot be copied or spread.",
+      "expires": "Start of Turn",
+      "opposite": "Trauma",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "safeguard",
+      "blocks_tag": "buff_clear_and_flip",
+      "notes": "Trauma removes Safeguard. Applies to all positive effects on the character while active. Cannot be spread via Passive or copied via abilities."
+    },
+    {
+      "name": "Stealth",
+      "description": "Stealth characters cannot be targeted if other targets are available.",
+      "expires": "End of Turn",
+      "opposite": "Bleed",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "stealth",
+      "blocks_tag": null,
+      "notes": "AoE attacks still hit Stealth characters. Chain attacks and passive attacks bypass Stealth (e.g. Azazel Ultimate chains bypass Stealth)."
+    },
+    {
+      "name": "Taunt",
+      "description": "Taunting characters must be targeted first.",
+      "expires": "Start of Turn",
+      "opposite": "Bleed",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "taunt",
+      "blocks_tag": null,
+      "notes": "Multiple Taunters: target with highest Speed Bar percentage is hit first. Overrides all targeting except Unavoidable abilities."
+    }
+  ],
+
+  "other": [
+    {
+      "name": "Assist Now",
+      "description": "Will assist the next character that attacks during this turn.",
+      "expires": "End of Any Turn",
+      "opposite": null,
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "assist_now",
+      "notes": "Fires on the next attacking character's turn regardless of who that is. Hank Pym basic calls Illuminati assists via this mechanic — the assist fires as part of Hank's action before the turn ends."
+    },
+    {
+      "name": "Charged",
+      "description": "This character is charged.",
+      "expires": "On Never Expire",
+      "opposite": null,
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "charged",
+      "notes": "Effect varies by character — Charged is a generic state flag, not a universal stat modifier. Sebastian Shaw while Charged: immune to Speed Bar reduction, Exposed, Vulnerable, Heal Block; gains up to 80% Damage Reduction. Strip Charged before focusing Shaw. Blastaar while holding Bomb Burst (a Charged variant): Speed Bar immune, gains +20% Speed per Bomb Burst in CCO."
+    },
+    {
+      "name": "Exhausted",
+      "description": "Decrease Armor, Damage, Focus, and Resistance by 20% per stack. Increase incoming damage by 20% per stack.",
+      "expires": "On Never Expire",
+      "opposite": null,
+      "damage_modifier": {
+        "incoming_damage_multiplier_per_stack": 1.20,
+        "applies_to": "all",
+        "max_stacks": "unknown — verify in-game",
+        "note": "Each stack independently multiplies incoming damage by 1.20. At 3 stacks: 1.20^3 = 1.728× incoming. Additive or multiplicative stacking TBD."
+      },
+      "stat_modifier": {
+        "Armor":      "-20% per stack",
+        "Damage":     "-20% per stack",
+        "Focus":      "-20% per stack",
+        "Resistance": "-20% per stack"
+      },
+      "mechanic_tag": "exhausted",
+      "notes": "Permanent until cleansed. Stacking debuff — each additional stack compounds the stat loss and incoming damage increase. Strips offensive and defensive capability simultaneously."
+    },
+    {
+      "name": "Exposed",
+      "description": "This character is exposed.",
+      "expires": "On Never Expire",
+      "opposite": null,
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "exposed",
+      "notes": "Generic exposed state — effect varies by character kit and game mode interactions. Sebastian Shaw while Charged is immune to Exposed. Some abilities deal bonus damage or apply additional effects to Exposed targets. Verify specific interactions per character."
+    },
+    {
+      "name": "Iso-8 Vulnerable",
+      "description": "This character is vulnerable. Increase incoming damage by 10% per stack.",
+      "expires": "On Never Expire",
+      "opposite": null,
+      "damage_modifier": {
+        "incoming_damage_multiplier_per_stack": 1.10,
+        "applies_to": "all",
+        "max_stacks": 5,
+        "max_multiplier": 1.50,
+        "note": "Each stack = +10% incoming damage. Caps at 5 stacks = +50% total (×1.50). Applied ON CRIT via ISO-8 — if attacker cannot crit (e.g. Polaris -100% Crit Chance blocks crits), no stacks are applied. Iron Patriot spawn passive applies 1 stack to all enemies without requiring a crit."
+      },
+      "stat_modifier": null,
+      "mechanic_tag": "iso8_vulnerable",
+      "notes": "Permanent until cleansed. Sebastian Shaw while Charged is immune to Vulnerable. Live validated at 5 stacks in Example 4: multiplier confirmed ×1.50. NOTE: Vulnerable does NOT prevent Speed Bar gain. No mechanic stops base Speed Bar progression entirely — blocks_speed_bar_fill only prevents non-standard external fills (from abilities/passives), not the character's own natural Speed Bar gain."
+    },
+    {
+      "name": "Revive Once",
+      "description": "Revive once on Death.",
+      "expires": "On Never Expire",
+      "opposite": null,
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "revive_once",
+      "notes": "Consumed on first death. Character returns with partial HP. Daring Warriors team passive prevents enemies from Reviving — a hard counter to Revive Once."
+    },
+    {
+      "name": "Max HP Damage",
+      "description": "Deals damage equal to a percentage of the target's Max Health. True damage — bypasses all defensive modifiers.",
+      "expires": null,
+      "opposite": null,
+      "damage_modifier": {
+        "applies_to": "max_hp_percentage",
+        "defense_up_exempt": true,
+        "defense_down_exempt": true,
+        "block_exempt": true,
+        "armor_exempt": true,
+        "vulnerable_applies": false,
+        "note": "True damage. Not reduced by Defense Up (×0.50 rule does NOT apply), Block Amount, Armor, or any other defensive modifier. The % of Max HP dealt is the full damage — no further multiplication or reduction. Confirmed by user (2026-03-20)."
+      },
+      "stat_modifier": null,
+      "mechanic_tag": "max_hp_damage",
+      "notes": "Characters with Max HP damage in their kit: Mephisto (basic), Quasar (basic), Blastaar (special). Extremely valuable against high-HP defenders and against targets with Defense Up, Block, or other damage mitigation — the mitigation is irrelevant. Scales directly with target's Max HP, so it is MORE effective against tankier targets (e.g. 25M HP 3D defenders) than against lower-HP targets (e.g. Eclipse at 8.88M HP). Prioritize Max HP damage attacks against the highest-HP living defender for maximum return."
+    },
+    {
+      "name": "Overpower",
+      "description": "Against enemies 1+ Overpower Rank(s) lower: Gain +50 Damage. Gain +50 Focus.",
+      "expires": null,
+      "opposite": null,
+      "damage_modifier": {
+        "outgoing_damage_flat_bonus": "+50 Damage stat per rank differential",
+        "note": "Flat stat bonus, not a percentage multiplier. Applied when attacker's Overpower rank exceeds the defender's by 1 or more. Stacks per rank of difference (verify)."
+      },
+      "stat_modifier": {
+        "Damage": "+50 flat per rank differential",
+        "Focus":  "+50 flat per rank differential"
+      },
+      "mechanic_tag": "overpower",
+      "notes": "Global combat system, not a buff applied to characters. Rank differential drives a flat damage/focus advantage. At high base stats (1M+ Damage), +50 flat is negligible — Overpower rank parity matters more for fairness than raw output."
+    }
+  ],
+
+  "negative": [
+    {
+      "name": "Ability Block",
+      "description": "Cannot use Special or Ultimate abilities.",
+      "expires": "End of Turn",
+      "opposite": "Evade",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "ability_block",
+      "notes": "Forces affected character to use only Basic attacks. Daring Warriors team passive grants immunity to Ability Block."
+    },
+    {
+      "name": "Blind",
+      "description": "Decrease Accuracy by 100%.",
+      "expires": "End of Turn",
+      "opposite": "Stealth",
+      "damage_modifier": null,
+      "stat_modifier": {
+        "Accuracy": "-100%"
+      },
+      "mechanic_tag": "blind",
+      "notes": "With 0 effective Accuracy, attacks are significantly more likely to miss or have reduced effect application. Characters with high base Accuracy may still land some hits."
+    },
+    {
+      "name": "Disrupted",
+      "description": "Additional positive effects cannot be applied to this character.",
+      "expires": "End of Turn",
+      "opposite": "Immunity",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "disrupted",
+      "blocks_tag": "buff_application",
+      "notes": "Does not remove existing buffs — only prevents new ones. Daimon Hellstrom Ultimate applies Disrupted. Counters Hank Pym Barrier regeneration and Speed Up reapplication on the affected turn."
+    },
+    {
+      "name": "Defense Down",
+      "description": "Increase incoming damage by 50%. Decrease Resistance by 50%.",
+      "expires": "End of Turn",
+      "opposite": "Defense Up",
+      "damage_modifier": {
+        "incoming_damage_multiplier": 1.50,
+        "applies_to": "all",
+        "piercing_exempt": false,
+        "note": "Stacks multiplicatively with Vulnerable. Defense Down + 5× Vulnerable = 1.50 × 1.50 = 2.25× total incoming damage."
+      },
+      "stat_modifier": {
+        "Resistance": "-50%"
+      },
+      "mechanic_tag": "defense_down"
+    },
+    {
+      "name": "Minor Defense Down",
+      "description": "Increase incoming damage by 25%. Decrease Resistance by 25%.",
+      "expires": "End of Turn",
+      "opposite": "Minor Defense Up",
+      "damage_modifier": {
+        "incoming_damage_multiplier": 1.25,
+        "applies_to": "all",
+        "piercing_exempt": false
+      },
+      "stat_modifier": {
+        "Resistance": "-25%"
+      },
+      "mechanic_tag": "minor_defense_down"
+    },
+    {
+      "name": "Offense Down",
+      "description": "Decrease outgoing damage by 50%. Decrease Focus by 50%.",
+      "expires": "End of Turn",
+      "opposite": "Offense Up",
+      "damage_modifier": {
+        "outgoing_damage_multiplier": 0.50,
+        "applies_to": "all"
+      },
+      "stat_modifier": {
+        "Focus": "-50%"
+      },
+      "mechanic_tag": "offense_down"
+    },
+    {
+      "name": "Minor Offense Down",
+      "description": "Decrease outgoing damage by 25%. Decrease Focus by 25%.",
+      "expires": "End of Turn",
+      "opposite": "Minor Offense Up",
+      "damage_modifier": {
+        "outgoing_damage_multiplier": 0.75,
+        "applies_to": "all"
+      },
+      "stat_modifier": {
+        "Focus": "-25%"
+      },
+      "mechanic_tag": "minor_offense_down"
+    },
+    {
+      "name": "Bleed",
+      "description": "Take damage equal to a percentage of the source character's Damage each turn.",
+      "expires": "Start of Turn",
+      "opposite": "Regeneration",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "bleed",
+      "dot_source": "source character Damage stat",
+      "notes": "Based on SOURCE character's Damage stat (the applier), not the recipient's. Multiple stacks are additive. Bleed damage is not reduced by armor or Defense Up (it is a DoT, not an attack)."
+    },
+    {
+      "name": "Minor Bleed",
+      "description": "Take minor damage equal to a percentage of the source character's Damage each turn.",
+      "expires": "Start of Turn",
+      "opposite": "Minor Regeneration",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "minor_bleed",
+      "dot_source": "source character Damage stat (reduced percentage vs Bleed)"
+    },
+    {
+      "name": "Heal Block",
+      "description": "Cannot be healed.",
+      "expires": "End of Turn",
+      "opposite": "Deathproof",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "heal_block",
+      "notes": "Prevents all healing: Regeneration ticks, ability heals, passive heals, and on-kill heals. Sebastian Shaw while Charged is immune to Heal Block."
+    },
+    {
+      "name": "Trauma",
+      "description": "Negative effects cannot be cleared or flipped. This effect cannot be copied or spread.",
+      "expires": "End of Turn",
+      "opposite": "Safeguard",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "trauma",
+      "blocks_tag": "debuff_clear_and_flip",
+      "notes": "Mirror of Safeguard for negative effects. Daimon Hellstrom Ultimate applies Trauma. Once Trauma is active, the target cannot cleanse their other debuffs (Bleed, Slow, Ability Block, etc.) for the duration."
+    },
+    {
+      "name": "Slow",
+      "description": "Decrease Speed by 50%.",
+      "expires": "End of Turn",
+      "opposite": "Speed Up",
+      "damage_modifier": null,
+      "stat_modifier": {
+        "Speed": "-50%",
+        "note": "Applied to base Speed stat. A character with SPD 130 under Slow acts at effective SPD 65. Apocalypse and Horseman allies are only reducible by Slow (immune to Speed Bar reduction from other sources)."
+      },
+      "mechanic_tag": "slow"
+    },
+    {
+      "name": "Silence",
+      "description": "This character cannot apply positive or negative effects and cannot reduce the duration of positive effects.",
+      "expires": "End of Turn",
+      "opposite": "Regeneration",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "silence",
+      "notes": "The silenced character can still deal damage and use abilities — they just cannot apply any buffs or debuffs as part of those abilities. Also prevents them from reducing enemy buff durations."
+    },
+    {
+      "name": "Stun",
+      "description": "Miss next turn. Cannot Dodge or Block while stunned.",
+      "expires": "End of Turn",
+      "opposite": "Counterattack",
+      "damage_modifier": null,
+      "stat_modifier": null,
+      "mechanic_tag": "stun",
+      "notes": "Stunned character loses their next turn entirely. Evade and Deflect are suppressed while Stun is active — the character cannot proc either if attacked while stunned."
+    }
+  ]
+}

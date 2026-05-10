@@ -1,0 +1,170 @@
+{
+  "_schema": {
+    "version": "1.0",
+    "description": "ISO-8 class definitions for MSF Cosmic Crucible. Each class provides stat bonuses and a unique combat mechanic. Used in Layer 6 (stat recalculation) and Layer 8 (combat flow) of the 8-layer reasoning chain.",
+    "stat_bonus_note": "Stat bonuses are additive percentage increases applied on top of base stats (after RS and Diamond scaling). They stack with passive stat multipliers.",
+    "vulnerable_interaction_note": "Vulnerable is central to several ISO mechanics. Cap is 5 stacks. Each stack = +10% incoming damage (max +50%). Raider and Skirmisher stack Vulnerable; Striker consumes it; Fortifier and Healer clear it. In Room 3 (Blood Transfusion), Vulnerable application rate is further boosted by ISO class.",
+    "war_ready_note": "WAR READY is a flag indicating the character can participate in Alliance War. It is not a buff and has no in-combat effect — disregard for all damage and mechanic calculations.",
+    "room_3_note": "Room 3 (Blood Transfusion) grants additional Vulnerable per hit based on ISO class: Fortifier/Healer = +1, Raider/Skirmisher = +2, Striker = +3. The room mechanic also grants +100% damage per Vulnerable stack on the attacking character, cleared at end of turn."
+  },
+
+  "classes": [
+
+    {
+      "class": "Striker",
+      "icon_color": "purple",
+      "role": "Vulnerable consumer — cashes in stacks for Max Health damage and self-healing",
+      "stat_bonuses": {
+        "damage_pct": 75,
+        "max_health_pct": 65,
+        "armor_pct": 20,
+        "focus_pct": 20,
+        "resistance_pct": 20
+      },
+      "mechanics": [
+        {
+          "trigger": "on_primary_hit",
+          "condition": "target has Vulnerable",
+          "effect": "Bonus Attack at 100% Damage based on this character's Basic. Clear 1 Vulnerable from target.",
+          "note": "Bonus Attack fires as part of the hit — not a separate turn. Clears exactly 1 Vulnerable stack per trigger."
+        },
+        {
+          "trigger": "on_primary_hit",
+          "condition": "target has 2 or more Vulnerable",
+          "effect": "Deal 20% of this character's Max Health as bonus damage to primary target. Heal self for 50% of the damage dealt.",
+          "note": "Max Health damage is flat — not affected by Defense Up or Armor. Self-heal is 50% of the Max Health damage value. Both conditions can trigger on the same hit if target has 2+ Vulnerable."
+        }
+      ],
+      "room_3_vulnerable_per_hit": 3,
+      "synergy_notes": "Best paired with Raider or Skirmisher to pre-stack Vulnerable. Extremely powerful in Room 3 where Vulnerable stacks faster. Multi-hit characters maximise Bonus Attack triggers."
+    },
+
+    {
+      "class": "Raider",
+      "icon_color": "purple",
+      "role": "Vulnerable stacker via crits and bonus attacks",
+      "stat_bonuses": {
+        "crit_chance_pct": 35,
+        "crit_damage_pct": 40,
+        "damage_pct": 40,
+        "max_health_pct": 65,
+        "armor_pct": 20,
+        "focus_pct": 20,
+        "resistance_pct": 20
+      },
+      "mechanics": [
+        {
+          "trigger": "on_active_ability_crit",
+          "condition": null,
+          "effect": "Apply +1 Vulnerable to target, up to a maximum of 5.",
+          "note": "Fires on any active ability crit — Basic, Special, Ultimate. Each crit = 1 stack."
+        },
+        {
+          "trigger": "on_active_ability_hit",
+          "condition": null,
+          "effect": "50% chance to Bonus Attack target for 90% Piercing + apply +1 Vulnerable, up to a maximum of 5.",
+          "note": "Piercing bypasses Armor but not Defense Up. 50% proc rate per hit — multi-hit abilities get multiple rolls. Each Bonus Attack can also trigger the crit mechanic above."
+        }
+      ],
+      "room_3_vulnerable_per_hit": 2,
+      "synergy_notes": "Designed to pair with Striker. High Crit Chance bonus makes Vulnerable stacking reliable. Bonus Attack adds extra Vulnerable and extra hits for Room 3 damage."
+    },
+
+    {
+      "class": "Skirmisher",
+      "icon_color": "purple",
+      "role": "Heavy Vulnerable stacker and debuffer — applies on all hit types including Assists and Counterattacks",
+      "stat_bonuses": {
+        "damage_on_assists_pct": 25,
+        "damage_pct": 60,
+        "max_health_pct": 65,
+        "armor_pct": 20,
+        "focus_pct": 120,
+        "resistance_pct": 20
+      },
+      "mechanics": [
+        {
+          "trigger": "on_primary_hit",
+          "condition": null,
+          "effect": "Apply 2 Vulnerable to primary target.",
+          "note": "Applies on primary attacks, Assists, and Counterattacks. 2 stacks per hit — fastest Vulnerable stacker of all classes."
+        },
+        {
+          "trigger": "on_primary_hit",
+          "condition": "target is Vulnerable",
+          "effect": "Flip 2 positive effects to Bleed. Gain +50% Focus for this attack.",
+          "note": "Applies on primary attacks, Assists, and Counterattacks. +120% base Focus + +50% situational Focus makes debuffs and flips very hard to resist. Bleed stacks from flipped positives deal damage over time."
+        }
+      ],
+      "room_3_vulnerable_per_hit": 2,
+      "synergy_notes": "Best on characters with high Assist or Counterattack rates (e.g. Daredevil with Counter stacks). +120% Focus is the highest of all classes — ideal for debuff-heavy kits. Multi-hit and chain attack characters stack Vulnerable extremely fast."
+    },
+
+    {
+      "class": "Fortifier",
+      "icon_color": "purple",
+      "role": "Defensive tank — clears Vulnerable on turn, gains Drain with Barrier",
+      "stat_bonuses": {
+        "damage_pct": 55,
+        "max_health_pct": 75,
+        "armor_pct": 20,
+        "focus_pct": 20,
+        "resistance_pct": 20,
+        "max_barrier_pct": 20
+      },
+      "mechanics": [
+        {
+          "trigger": "on_turn",
+          "condition": null,
+          "effect": "Gain Minor Defense Up for 2 turns. Clear all Vulnerable from self.",
+          "note": "Clears ALL Vulnerable stacks on turn — acts as a hard counter to Raider/Skirmisher stacking. Minor Defense Up is a weaker version of Defense Up — reduces incoming damage."
+        },
+        {
+          "trigger": "passive_permanent",
+          "condition": "this character has Barrier",
+          "effect": "Gain +55% Drain.",
+          "note": "Drain = heal for a % of damage dealt. +55% Drain while Barrierred makes Fortifier characters very self-sustaining when protected."
+        },
+        {
+          "trigger": "passive_permanent",
+          "condition": null,
+          "effect": "Gain +20% Max Barrier.",
+          "note": "Increases the maximum Barrier this character can hold. Stacks with passive Barrier grants."
+        }
+      ],
+      "room_3_vulnerable_per_hit": 1,
+      "synergy_notes": "Best on Protectors and tanks who hold Barrier frequently. Clears own Vulnerable each turn — poor synergy with Room 3 for the equipping character but protects them from opponent Vulnerable stacking. +75% Max Health is the highest health bonus alongside Healer."
+    },
+
+    {
+      "class": "Healer",
+      "icon_color": "purple",
+      "role": "Support sustain — heals and cleanses most injured ally on every hit, clears Vulnerable on Ultimate",
+      "stat_bonuses": {
+        "active_healing_pct": 45,
+        "damage_pct": 40,
+        "max_health_pct": 75,
+        "armor_pct": 30,
+        "focus_pct": 20,
+        "resistance_pct": 20
+      },
+      "mechanics": [
+        {
+          "trigger": "on_primary_hit",
+          "condition": null,
+          "effect": "Apply Regeneration to most injured ally. Heal that ally for 10% of this character's Max Health. Clear 1 Bleed or Minor Bleed from most injured ally — prioritizes Bleed over Minor Bleed.",
+          "note": "Fires on every primary hit — constant healing and cleansing for the team. 10% Max Health heal scales with this character's HP stat, not the ally's."
+        },
+        {
+          "trigger": "on_ultimate_use",
+          "condition": null,
+          "effect": "Clear 2 Vulnerable from self and all allies.",
+          "note": "Team-wide Vulnerable clear on Ultimate — soft counter to Raider/Skirmisher stacking. Fires when this character uses their Ultimate, not when any ally does."
+        }
+      ],
+      "room_3_vulnerable_per_hit": 1,
+      "synergy_notes": "Best on Support characters who attack frequently. +45% Active Healing amplifies all healing abilities. +30% Armor is highest of all classes. Ultimate Vulnerable clear is valuable against Raider/Skirmisher heavy teams. +75% Max Health tied with Fortifier for highest."
+    }
+
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "stat_filter": {
+    "tier": "5d",
+    "min_health": 20000000,
+    "min_damage": 1200000,
+    "note": "Default filter at 5d (7RS+5D). Reduces ~360 chars to ~95 competitive options. Thresholds apply to stats as if at 7RS+5D without passives or ISO — passives applied in Layer 6."
+  },
+  "gear_tier": {
+    "current": "gt21",
+    "gt21_cc_bonus": 30,
+    "gt21_cd_bonus": 20,
+    "note": "GT21 gear set grants +30 Crit Chance and +20 Crit Damage as flat bonuses not captured in CSV export. Applied universally at CSV load time for all competitive characters. Net result: baseline CC=40, CD=150 before ISO or passive adjustments."
+  },
+  "stark_tech": {
+    "export_level": 1,
+    "max_level": 25,
+    "max_bonus_pct": 25,
+    "affected_stats": ["HEALTH", "DAMAGE", "ARMOR", "FOCUS", "RESIST"],
+    "note": "CSV exported at Stark Tech level 1. Stark Tech max (level 25) grants +25% to all primary stats. For top-tier competitive play, both attacker and defender are at max Stark — the effect is symmetric and cancels out for kill-threshold analysis. Stark scaling can be applied explicitly if comparing non-max-Stark scenarios."
+  },
+  "defaults": {
+    "tier": "3d",
+    "filter_tier": "5d"
+  }
+}

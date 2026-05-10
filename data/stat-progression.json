@@ -1,0 +1,64 @@
+{
+  "_schema": {
+    "version": "1.0",
+    "description": "Stat multiplier table for Red Stars (1-7) and Diamonds (0-5). Applied additively to base stats. Speed is explicitly excluded — Speed does not scale with RS or diamonds.",
+    "formula": "effective_stat = base_stat × (1 + rs_bonus + diamond_bonus)",
+    "stats_affected": ["HEALTH", "DAMAGE", "ARMOR", "FOCUS", "RESIST"],
+    "stats_excluded": ["SPEED", "CRIT DAMAGE", "CRIT CHANCE", "DODGE CHANCE", "BLOCK CHANCE", "BLOCK AMOUNT", "ACCURACY"],
+    "csv_reference_note": "Reference file: hero-stat-list-7yellow-starktech1-no-passives-g21-level110.csv at GT21 / Level 110 / 7 Yellow Stars / Stark Tech 1 / No Passives / No ISO. This is the 7Y base = x1.00. To get stats at any tier: csv_stat × Get-StatMultiplier(RS, D). Example: 7RS+3D = csv_stat × 3.00. The old hero-stat-list.csv had passives baked in at 7RS+5D — replaced by this clean reference.",
+    "consolidation_path": "Load-Tier reads the 7Y base CSV and scales to the requested tier using Get-StatMultiplier(7, targetD) directly (reference = x1.00). Load-Tier('5d') returns 7Y x4.00 = 5D-equivalent. Invoke-StatTier receives that 5D-equivalent and divides by 4.00 before multiplying by the target multiplier. Net result: csv_stat x target_mult. GT21 CC/CD bonuses (+30 CC, +20 CD) are applied by Load-Tier after tier scaling."
+  },
+
+  "red_stars": {
+    "description": "Additive % bonus to base stats per Red Star level.",
+    "1": 0.05,
+    "2": 0.10,
+    "3": 0.20,
+    "4": 0.35,
+    "5": 0.50,
+    "6": 0.60,
+    "7": 0.75
+  },
+
+  "diamonds": {
+    "description": "Additive % bonus to base stats per Diamond level. Stacks with Red Star bonus.",
+    "0": 0.00,
+    "1": 0.90,
+    "2": 1.05,
+    "3": 1.25,
+    "4": 1.75,
+    "5": 2.25
+  },
+
+  "combined_multipliers": {
+    "description": "Pre-computed multipliers for common 7RS + diamond combinations. 7RS is assumed for all competitive Crucible characters unless noted.",
+    "7RS_0D": 1.75,
+    "7RS_1D": 2.65,
+    "7RS_2D": 2.80,
+    "7RS_3D": 3.00,
+    "7RS_4D": 3.50,
+    "7RS_5D": 4.00,
+    "6RS_3D": 2.85,
+    "6RS_4D": 3.35,
+    "6RS_5D": 3.85
+  },
+
+  "tier_to_tier_ratios": {
+    "description": "Multiplier to convert between tiers at 7RS. Apply to the stat at the source tier.",
+    "3d_to_4d": 1.1667,
+    "3d_to_5d": 1.3333,
+    "4d_to_5d": 1.1429,
+    "4d_to_3d": 0.8571,
+    "5d_to_3d": 0.7500,
+    "5d_to_4d": 0.8750
+  },
+
+  "notes": [
+    "Progression tiers: Yellow Stars (base character, 0-7Y) → Red Stars (0-7R, unlocked after 7Y) → Diamonds (0-5D, unlocked ONLY at 7R). Diamonds are impossible below 7R.",
+    "Red Stars and Diamonds are additive percentage increases to the base (7Y, 0R, 0D) stat.",
+    "Speed does not scale. A character's Speed stat is the same whether they are 1RS or 7RS 5D.",
+    "Crit Damage, Crit Chance, Block, Dodge, Accuracy also do not scale — these are fixed in the CSV.",
+    "Diamond progression is non-linear and significant: 1D adds 90% of base, each subsequent diamond adds 15-50% more. The jump from 3D to 4D (+50% base) and 4D to 5D (+50% base) is the largest progression gap.",
+    "A 7RS 5D character has 4× the HP/Damage of a 7RS 0D character (4.00 vs 1.75 — ratio 2.29×). The diamond gap is larger than the RS gap."
+  ]
+}

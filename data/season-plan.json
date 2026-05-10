@@ -1,0 +1,24 @@
+{
+  "_schema": {
+    "version": "1.0",
+    "description": "Season plan: 30 defense slots (5 per room) and used offense teams.",
+    "rule": "Each character appears exactly once across defense + offense_used. Duplicate = hard error."
+  },
+  "season": "",
+  "defense": {
+    "room1": [],
+    "room2": [],
+    "room3": [],
+    "room4": [],
+    "room5": [],
+    "room6": []
+  },
+  "offense_used": {
+    "room1": [],
+    "room2": [],
+    "room3": [],
+    "room4": [],
+    "room5": [],
+    "room6": []
+  }
+}

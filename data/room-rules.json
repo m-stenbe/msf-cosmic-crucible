@@ -1,0 +1,218 @@
+[
+  {
+    "tournament_id": "u32",
+    "tournament_name": "Ultimate 32 Best Buddies Tourney",
+    "active": false,
+    "status": "current",
+    "global_rules": [
+      {
+        "type": "trait_grant",
+        "source_traits": [
+          "Xmen", "ImmortalXMen",
+          "Avenger", "Wave1Avenger", "NewAvenger", "MightyAvenger",
+          "SecretAvenger", "YoungAvenger", "BionicAvenger", "UncannyAvenger",
+          "SpiderVerse"
+        ],
+        "source_characters": [ "Deadpool" ],
+        "granted_traits": [
+          "Xmen", "ImmortalXMen",
+          "Avenger", "Wave1Avenger", "NewAvenger", "MightyAvenger",
+          "SecretAvenger", "YoungAvenger", "BionicAvenger", "UncannyAvenger",
+          "SpiderVerse"
+        ],
+        "scope": "offense_and_defense",
+        "description": "Deadpool (character) + X-men, Avengers, and Spider-Verse characters gain all X-men, Avenger, and Spider-Verse traits cross-faction."
+      },
+      {
+        "type": "defense_bonus",
+        "scope": "defense_only",
+        "description": "All defenders: +20% Max Health, +10% Damage. Gain +1 Exhausted after each completed attack. Canceled combats do not gain Exhausted."
+      }
+    ],
+    "rooms": [
+      {
+        "room": 1,
+        "name": "Stage 1 - War On Crucible",
+        "rules": [
+          {
+            "type": "global_mechanic",
+            "scope": "offense_and_defense",
+            "description": "Room counts as a War. All War-gated abilities on both teams activate."
+          },
+          {
+            "type": "war_mode",
+            "scope": "offense_and_defense",
+            "description": "WAR MODE ACTIVE — any ability with a War-gate (visible in the character kit as a War icon or 'In War:' condition) is enabled for BOTH teams. Check character_abilities.md for War-gated passive branches before assessing this room — a character's effective kit may be substantially different from normal Crucible rooms. Examples: additional passive triggers, on-kill chains, spawn buffs that are otherwise dormant."
+          },
+          {
+            "type": "trait_grant",
+            "source_traits": ["Retcon", "Xmen", "ImmortalXMen"],
+            "granted_traits": ["Retcon", "Xmen", "ImmortalXMen"],
+            "scope": "offense_and_defense",
+            "description": "Retcon and X-Men characters gain all of: Retcon, Xmen, ImmortalXMen traits cross-faction. A mixed Retcon/X-Men team of 5 fully satisfies the '5 Retcon allies' requirement for Retcon passive triggers, and vice versa."
+          }
+        ]
+      },
+      {
+        "room": 2,
+        "name": "Stage 2 - R&R",
+        "rules": [
+          {
+            "type": "global_mechanic",
+            "scope": "offense_and_defense",
+            "description": "On heal, gain Offense Up. On any turn, characters with Offense Up gain Defense Up. On any turn, characters with Offense Down gain +15% Max Health as Barrier."
+          }
+        ]
+      },
+      {
+        "room": 3,
+        "name": "Stage 3 - Blood Transfusion",
+        "rules": [
+          {
+            "type": "global_mechanic",
+            "scope": "offense_and_defense",
+            "description": "On turn, gain Bleed. Characters with Bleed gain +5% Damage per Bleed stack. When applying Bleed, gain Defense Up."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tournament_id": "cc_season_21",
+    "tournament_name": "CC Season 21 - The Moon Cycle",
+    "active": true,
+    "status": "upcoming",
+    "global_rules": [
+      {
+        "type": "trait_bonus",
+        "value": "DaringWarrior",
+        "scope": "offense_and_defense",
+        "description": "Daring Warrior: When Eclipse allies have New Moon, gain +20% Damage. When Eclipse allies have Full Moon, gain +20% Healing. When Eclipse allies have Crescent Moon, gain +20% Focus."
+      },
+      {
+        "type": "defense_bonus",
+        "scope": "defense_only",
+        "description": "All defenders: +20% Max Health, +10% Damage. Gain +1 Exhausted after each completed attack. Canceled combats do not gain Exhausted."
+      }
+    ],
+    "rooms": [
+      {
+        "room": 1,
+        "name": "Stage 1 - Standard Room",
+        "rules": []
+      },
+      {
+        "room": 2,
+        "name": "Stage 2 - Standard Room",
+        "rules": []
+      },
+      {
+        "room": 3,
+        "name": "Stage 3 - Combat Support",
+        "rules": [
+          {
+            "type": "iso_bonus",
+            "iso_class": "Fortifier",
+            "scope": "offense_and_defense",
+            "description": "On hit, apply +1 Vulnerable (up to 20)."
+          },
+          {
+            "type": "iso_bonus",
+            "iso_class": "Healer",
+            "scope": "offense_and_defense",
+            "description": "On hit, apply +1 Vulnerable (up to 20)."
+          },
+          {
+            "type": "iso_bonus",
+            "iso_class": "Raider",
+            "scope": "offense_and_defense",
+            "description": "On hit, apply +2 Vulnerable (up to 20)."
+          },
+          {
+            "type": "iso_bonus",
+            "iso_class": "Skirmisher",
+            "scope": "offense_and_defense",
+            "description": "On hit, apply +2 Vulnerable (up to 20)."
+          },
+          {
+            "type": "iso_bonus",
+            "iso_class": "Striker",
+            "scope": "offense_and_defense",
+            "description": "On hit, apply +3 Vulnerable (up to 20)."
+          },
+          {
+            "type": "global_mechanic",
+            "scope": "offense_and_defense",
+            "description": "When attacking, gain +100% damage per Vulnerable stack on the attacking character. Clear all Vulnerable at end of turn."
+          }
+        ]
+      },
+      {
+        "room": 4,
+        "name": "Stage 4 - R&R",
+        "rules": [
+          {
+            "type": "global_mechanic",
+            "scope": "offense_and_defense",
+            "description": "On heal, gain Offense Up. On any turn, characters with Offense Up gain Defense Up. On any turn, characters with Offense Down gain +15% Max Health as Barrier."
+          }
+        ]
+      },
+      {
+        "room": 5,
+        "name": "Stage 5 - Best Buddies",
+        "rules": [
+          {
+            "type": "trait_grant",
+            "source_traits": [
+              "Retcon",
+              "Xmen", "ImmortalXMen",
+              "Avenger", "Wave1Avenger", "NewAvenger", "MightyAvenger",
+              "SecretAvenger", "YoungAvenger", "BionicAvenger", "UncannyAvenger",
+              "SpiderVerse"
+            ],
+            "granted_traits": [
+              "Retcon",
+              "Xmen", "ImmortalXMen",
+              "Avenger", "Wave1Avenger", "NewAvenger", "MightyAvenger",
+              "SecretAvenger", "YoungAvenger", "BionicAvenger", "UncannyAvenger",
+              "SpiderVerse"
+            ],
+            "scope": "offense_and_defense",
+            "description": "Retcon, X-Men, Avengers, and Spider-Verse characters gain ALL of those traits cross-faction."
+          }
+        ]
+      },
+      {
+        "room": 6,
+        "name": "Stage 6 - Raids Up!",
+        "rules": [
+          {
+            "type": "trait_grant",
+            "source_traits": [
+              "Vigilante", "Thunderbolt", "ImmortalWeapon",
+              "HellfireClub", "InsidiousSix", "Champion"
+            ],
+            "granted_traits": [
+              "Vigilante", "Thunderbolt", "ImmortalWeapon",
+              "HellfireClub", "InsidiousSix", "Champion"
+            ],
+            "scope": "offense_and_defense",
+            "description": "Vigilante, Thunderbolts, Immortal Weapons, Hellfire Club, Insidious 6, and Champions gain all six traits cross-faction."
+          },
+          {
+            "type": "stat_multiplier",
+            "stat": "primary_stats",
+            "multiplier": 1.0,
+            "trait_required": [
+              "Vigilante", "Thunderbolt", "ImmortalWeapon",
+              "HellfireClub", "InsidiousSix", "Champion"
+            ],
+            "scope": "offense_and_defense",
+            "description": "+100% Primary Stats for all eligible characters (any of the six Raids Up traits)."
+          }
+        ]
+      }
+    ]
+  }
+]
