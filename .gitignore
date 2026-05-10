@@ -1,0 +1,23 @@
+# IDE / tool settings
+.claude/
+
+# Runtime artifacts
+cache/
+null
+
+# Private / scratch files
+data/conversationwithchatgpt.txt
+data/check_csv.ps1
+data/check_csv2.ps1
+data/check_csv3.ps1
+data/test_pal.ps1
+data/test_pal2.ps1
+data/matchup_stats.ps1
+parse_check.ps1
+
+# One-shot data bootstrap scripts (database already committed)
+scripts/
+
+# Season history snapshots (game-specific, not engineering showcase)
+data/cc_season20_results.json
+data/meta-history.json
