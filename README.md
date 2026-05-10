@@ -1,6 +1,6 @@
 # MSF Cosmic Crucible Helper
 
-A PowerShell CLI for **Cosmic Crucible** — the competitive 6v6 game mode in Marvel Strike Force. Built iteratively over several months as a personal engineering challenge.
+A PowerShell CLI for **Cosmic Crucible** — the competitive 5v5 game mode in Marvel Strike Force. Built iteratively over several months as a personal engineering challenge.
 
 ---
 
