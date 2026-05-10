@@ -1,0 +1,4019 @@
+﻿{
+    "Abomination":  {
+                        "id":  "Abomination",
+                        "traits":  [
+                                       "Villain",
+                                       "Global",
+                                       "Bio",
+                                       "Brawler",
+                                       "Gamma"
+                                   ]
+                    },
+    "Absorbing Man":  {
+                          "id":  "AbsorbingMan",
+                          "traits":  [
+                                         "Villain",
+                                         "Global",
+                                         "Mystic",
+                                         "Protector",
+                                         "MastersOfEvil"
+                                     ]
+                      },
+    "Adam Warlock":  {
+                         "id":  "AdamWarlock",
+                         "traits":  [
+                                        "Hero",
+                                        "Cosmic",
+                                        "Mystic",
+                                        "Support",
+                                        "InfinityWatch",
+                                        "GalacticCouncil",
+                                        "Legendary"
+                                    ]
+                     },
+    "Agatha Harkness":  {
+                            "id":  "AgathaHarkness",
+                            "traits":  [
+                                           "Villain",
+                                           "Global",
+                                           "Mystic",
+                                           "Support",
+                                           "Darkhold",
+                                           "Nightstalker"
+                                       ]
+                        },
+    "Agent Venom":  {
+                        "id":  "AgentVenom",
+                        "traits":  [
+                                       "Hero",
+                                       "Global",
+                                       "Bio",
+                                       "Blaster",
+                                       "SpiderVerse",
+                                       "Symbiote",
+                                       "Rebirth"
+                                   ]
+                    },
+    "A.I.M. Infector":  {
+                            "id":  "AimControl_Infect",
+                            "traits":  [
+                                           "Villain",
+                                           "Global",
+                                           "Bio",
+                                           "Controller",
+                                           "Aim",
+                                           "Minion"
+                                       ]
+                        },
+    "A.I.M. Monstrosity":  {
+                               "id":  "AimDmg_Offense",
+                               "traits":  [
+                                              "Villain",
+                                              "Global",
+                                              "Bio",
+                                              "Brawler",
+                                              "Aim",
+                                              "Minion"
+                                          ]
+                           },
+    "A.I.M. Assaulter":  {
+                             "id":  "AimDmg_Speed",
+                             "traits":  [
+                                            "Villain",
+                                            "Global",
+                                            "Tech",
+                                            "Blaster",
+                                            "Aim",
+                                            "Minion"
+                                        ]
+                         },
+    "A.I.M. Researcher":  {
+                              "id":  "AimSupport_Heal",
+                              "traits":  [
+                                             "Villain",
+                                             "Global",
+                                             "Skill",
+                                             "Support",
+                                             "Aim",
+                                             "Minion"
+                                         ]
+                          },
+    "A.I.M. Security":  {
+                            "id":  "AimTank_Taunt",
+                            "traits":  [
+                                           "Villain",
+                                           "Global",
+                                           "Tech",
+                                           "Protector",
+                                           "Aim",
+                                           "Minion"
+                                       ]
+                        },
+    "Brawn":  {
+                  "id":  "AmadeusCho",
+                  "traits":  [
+                                 "Hero",
+                                 "Global",
+                                 "Bio",
+                                 "Support",
+                                 "Gamma",
+                                 "Champion"
+                             ]
+              },
+    "America Chavez":  {
+                           "id":  "AmericaChavez",
+                           "traits":  [
+                                          "Hero",
+                                          "Cosmic",
+                                          "Mystic",
+                                          "Brawler",
+                                          "YoungAvenger"
+                                      ]
+                       },
+    "Ancient One":  {
+                        "id":  "AncientOne",
+                        "traits":  [
+                                       "Hero",
+                                       "Global",
+                                       "Mystic",
+                                       "Brawler",
+                                       "Astral"
+                                   ]
+                    },
+    "Anti-Venom":  {
+                       "id":  "AntiVenom",
+                       "traits":  [
+                                      "Hero",
+                                      "City",
+                                      "Bio",
+                                      "Support",
+                                      "SpiderVerse",
+                                      "Symbiote"
+                                  ]
+                   },
+    "Ant-Man":  {
+                    "id":  "AntMan",
+                    "traits":  [
+                                   "Hero",
+                                   "Global",
+                                   "Tech",
+                                   "Controller",
+                                   "Avenger",
+                                   "PymTech",
+                                   "Infestation"
+                               ]
+                },
+    "Apocalypse":  {
+                       "id":  "Apocalypse",
+                       "traits":  [
+                                      "Villain",
+                                      "Global",
+                                      "Mutant",
+                                      "Support",
+                                      "Mythic",
+                                      "DARK_PROMOTION"
+                                  ]
+                   },
+    "Archangel":  {
+                      "id":  "Archangel",
+                      "traits":  [
+                                     "Villain",
+                                     "Global",
+                                     "Mutant",
+                                     "Blaster",
+                                     "Deathseed",
+                                     "Horseman",
+                                     "Legendary",
+                                     "DARK_PROMOTION"
+                                 ]
+                  },
+    "Ares":  {
+                 "id":  "Ares",
+                 "traits":  [
+                                "Villain",
+                                "Global",
+                                "Mystic",
+                                "Protector"
+                            ]
+             },
+    "Annihilus":  {
+                      "id":  "Annihilus",
+                      "traits":  [
+                                     "Villain",
+                                     "Cosmic",
+                                     "Tech",
+                                     "Blaster",
+                                     "Mythic",
+                                     "GalacticCouncil"
+                                 ]
+                  },
+    "Azazel":  {
+                   "id":  "Azazel",
+                   "traits":  [
+                                  "Villain",
+                                  "Cosmic",
+                                  "Mutant",
+                                  "Brawler",
+                                  "HellfireClub",
+                                  "Accursed"
+                              ]
+               },
+    "Mordo":  {
+                  "id":  "BaronMordo",
+                  "traits":  [
+                                 "Villain",
+                                 "Cosmic",
+                                 "Mystic",
+                                 "Controller",
+                                 "Supernatural",
+                                 "DarkHunter",
+                                 "Accursed"
+                             ]
+              },
+    "Beast":  {
+                  "id":  "Beast",
+                  "traits":  [
+                                 "Hero",
+                                 "Global",
+                                 "Mutant",
+                                 "Support",
+                                 "Uncanny",
+                                 "Astonishing",
+                                 "ImmortalXMen",
+                                 "UncannyAvenger"
+                             ]
+              },
+    "Beta Ray Bill":  {
+                          "id":  "BetaRayBill",
+                          "traits":  [
+                                         "Hero",
+                                         "Cosmic",
+                                         "Mystic",
+                                         "Protector",
+                                         "Bifrost",
+                                         "Asgard"
+                                     ]
+                      },
+    "Bishop":  {
+                   "id":  "Bishop",
+                   "traits":  [
+                                  "Hero",
+                                  "Cosmic",
+                                  "Mutant",
+                                  "Blaster",
+                                  "Astonishing"
+                              ]
+               },
+    "Black Bolt":  {
+                       "id":  "BlackBolt",
+                       "traits":  [
+                                      "Hero",
+                                      "Cosmic",
+                                      "Bio",
+                                      "Blaster",
+                                      "Inhuman",
+                                      "Legendary",
+                                      "Illuminati"
+                                  ]
+                   },
+    "Black Cat":  {
+                      "id":  "BlackCat",
+                      "traits":  [
+                                     "Villain",
+                                     "City",
+                                     "Skill",
+                                     "Brawler",
+                                     "SpiderVerse",
+                                     "SecretDefender",
+                                     "Legendary",
+                                     "DARK_PROMOTION"
+                                 ]
+                  },
+    "Black Knight":  {
+                         "id":  "BlackKnight",
+                         "traits":  [
+                                        "Hero",
+                                        "Global",
+                                        "Skill",
+                                        "Protector",
+                                        "OutOfTime",
+                                        "DARK_PROMOTION"
+                                    ]
+                     },
+    "Black Panther":  {
+                          "id":  "BlackPanther",
+                          "traits":  [
+                                         "Hero",
+                                         "Global",
+                                         "Mystic",
+                                         "Brawler",
+                                         "Avenger",
+                                         "Wakanda",
+                                         "WarDog"
+                                     ]
+                      },
+    "Black Panther (1MM)":  {
+                                "id":  "BlackPantherBC",
+                                "traits":  [
+                                               "Hero",
+                                               "Global",
+                                               "Mystic",
+                                               "Brawler",
+                                               "Wakanda",
+                                               "WarDog"
+                                           ]
+                            },
+    "Black Panther (Shuri)":  {
+                                  "id":  "BlackPantherShuri",
+                                  "traits":  [
+                                                 "Hero",
+                                                 "Global",
+                                                 "Mystic",
+                                                 "Controller",
+                                                 "Wakanda",
+                                                 "Illuminati"
+                                             ]
+                              },
+    "Black Widow":  {
+                        "id":  "BlackWidow",
+                        "traits":  [
+                                       "Hero",
+                                       "Global",
+                                       "Skill",
+                                       "Controller",
+                                       "Shield",
+                                       "Wave1Avenger",
+                                       "Military",
+                                       "Infestation"
+                                   ]
+                    },
+    "Blade":  {
+                  "id":  "Blade",
+                  "traits":  [
+                                 "Hero",
+                                 "City",
+                                 "Mystic",
+                                 "Brawler",
+                                 "Vampire",
+                                 "Nightstalker"
+                             ]
+              },
+    "Blastaar":  {
+                     "id":  "Blastaar",
+                     "traits":  [
+                                    "Villain",
+                                    "Cosmic",
+                                    "Bio",
+                                    "Blaster",
+                                    "GalacticCouncil",
+                                    "Legendary",
+                                    "DARK_PROMOTION"
+                                ]
+                 },
+    "Blob":  {
+                 "id":  "Blob",
+                 "traits":  [
+                                "Villain",
+                                "Global",
+                                "Mutant",
+                                "Protector",
+                                "Brotherhood"
+                            ]
+             },
+    "Blue Marvel":  {
+                        "id":  "BlueMarvel",
+                        "traits":  [
+                                       "Hero",
+                                       "Cosmic",
+                                       "Bio",
+                                       "Controller",
+                                       "Epic"
+                                   ]
+                    },
+    "Bucky Barnes":  {
+                         "id":  "BuckyBarnes",
+                         "traits":  [
+                                        "Hero",
+                                        "Global",
+                                        "Skill",
+                                        "Blaster",
+                                        "Invader"
+                                    ]
+                     },
+    "Bullseye":  {
+                     "id":  "Bullseye",
+                     "traits":  [
+                                    "Villain",
+                                    "City",
+                                    "Skill",
+                                    "Blaster",
+                                    "Mercenary"
+                                ]
+                 },
+    "Cable":  {
+                  "id":  "Cable",
+                  "traits":  [
+                                 "Hero",
+                                 "Cosmic",
+                                 "Mutant",
+                                 "Blaster",
+                                 "Xforce",
+                                 "ImmortalXMen"
+                             ]
+              },
+    "Cannonball":  {
+                       "id":  "Cannonball",
+                       "traits":  [
+                                      "Hero",
+                                      "Global",
+                                      "Mutant",
+                                      "Protector",
+                                      "Xmen",
+                                      "NewMutant"
+                                  ]
+                   },
+    "Captain America":  {
+                            "id":  "CaptainAmerica",
+                            "traits":  [
+                                           "Hero",
+                                           "Global",
+                                           "Bio",
+                                           "Protector",
+                                           "Shield",
+                                           "Military",
+                                           "Wave1Avenger",
+                                           "Rebirth",
+                                           "OutOfTime"
+                                       ]
+                        },
+    "Captain America (WWII)":  {
+                                   "id":  "CaptainAmericaWW2",
+                                   "traits":  [
+                                                  "Hero",
+                                                  "Global",
+                                                  "Skill",
+                                                  "Controller",
+                                                  "Invader"
+                                              ]
+                               },
+    "Captain Britain":  {
+                            "id":  "CaptainBritain",
+                            "traits":  [
+                                           "Hero",
+                                           "Global",
+                                           "Mystic",
+                                           "Protector",
+                                           "Illuminati",
+                                           "Epic",
+                                           "DARK_PROMOTION"
+                                       ]
+                        },
+    "Captain Carter":  {
+                           "id":  "CaptainCarter",
+                           "traits":  [
+                                          "Hero",
+                                          "Global",
+                                          "Bio",
+                                          "Support",
+                                          "Rebirth",
+                                          "OutOfTime"
+                                      ]
+                       },
+    "Captain Marvel":  {
+                           "id":  "CaptainMarvel",
+                           "traits":  [
+                                          "Hero",
+                                          "Cosmic",
+                                          "Bio",
+                                          "Brawler",
+                                          "Kree",
+                                          "Military",
+                                          "AForce"
+                                      ]
+                       },
+    "Carnage":  {
+                    "id":  "Carnage",
+                    "traits":  [
+                                   "Villain",
+                                   "City",
+                                   "Bio",
+                                   "Brawler",
+                                   "SpiderVerse",
+                                   "Symbiote",
+                                   "HiveMind"
+                               ]
+                },
+    "Cloak":  {
+                  "id":  "Cloak",
+                  "traits":  [
+                                 "Hero",
+                                 "City",
+                                 "Mystic",
+                                 "Controller",
+                                 "NewWarrior"
+                             ]
+              },
+    "Colleen Wing":  {
+                         "id":  "ColleenWing",
+                         "traits":  [
+                                        "Hero",
+                                        "City",
+                                        "Skill",
+                                        "Brawler",
+                                        "HeroesForHire"
+                                    ]
+                     },
+    "Colossus":  {
+                     "id":  "Colossus",
+                     "traits":  [
+                                    "Hero",
+                                    "Global",
+                                    "Mutant",
+                                    "Protector",
+                                    "Uncanny"
+                                ]
+                 },
+    "Corvus Glaive":  {
+                          "id":  "CorvusGlaive",
+                          "traits":  [
+                                         "Villain",
+                                         "Cosmic",
+                                         "Skill",
+                                         "Brawler",
+                                         "BlackOrder"
+                                     ]
+                      },
+    "Cosmic Ghost Rider":  {
+                               "id":  "CosmicGhostRider",
+                               "traits":  [
+                                              "Hero",
+                                              "Cosmic",
+                                              "Mystic",
+                                              "Controller",
+                                              "OutOfTime"
+                                          ]
+                           },
+    "Cosmo":  {
+                  "id":  "Cosmo",
+                  "traits":  [
+                                 "Hero",
+                                 "Cosmic",
+                                 "Bio",
+                                 "Support",
+                                 "GotG",
+                                 "Knowhere"
+                             ]
+              },
+    "Agent Coulson":  {
+                          "id":  "Coulson",
+                          "traits":  [
+                                         "Hero",
+                                         "Global",
+                                         "Tech",
+                                         "Controller",
+                                         "Avenger",
+                                         "Shield",
+                                         "NewAvenger"
+                                     ]
+                      },
+    "Crossbones":  {
+                       "id":  "Crossbones",
+                       "traits":  [
+                                      "Villain",
+                                      "Global",
+                                      "Tech",
+                                      "Protector",
+                                      "Hydra"
+                                  ]
+                   },
+    "Crystal":  {
+                    "id":  "Crystal",
+                    "traits":  [
+                                   "Hero",
+                                   "Cosmic",
+                                   "Bio",
+                                   "Blaster",
+                                   "Inhuman"
+                               ]
+                },
+    "Cull Obsidian":  {
+                          "id":  "CullObsidian",
+                          "traits":  [
+                                         "Villain",
+                                         "Cosmic",
+                                         "Bio",
+                                         "Protector",
+                                         "BlackOrder"
+                                     ]
+                      },
+    "Cyclops":  {
+                    "id":  "Cyclops",
+                    "traits":  [
+                                   "Hero",
+                                   "Global",
+                                   "Mutant",
+                                   "Blaster",
+                                   "Uncanny",
+                                   "XTreme"
+                               ]
+                },
+    "Dagger":  {
+                   "id":  "Dagger",
+                   "traits":  [
+                                  "Hero",
+                                  "City",
+                                  "Mystic",
+                                  "Support",
+                                  "NewWarrior"
+                              ]
+               },
+    "Daimon Hellstrom":  {
+                             "id":  "DaimonHellstrom",
+                             "traits":  [
+                                            "Hero",
+                                            "Global",
+                                            "Mystic",
+                                            "Controller",
+                                            "Brimstone"
+                                        ]
+                         },
+    "Daken":  {
+                  "id":  "Daken",
+                  "traits":  [
+                                 "Villain",
+                                 "Global",
+                                 "Mutant",
+                                 "Controller",
+                                 "Mercenary",
+                                 "MercsForMoney"
+                             ]
+              },
+    "Daredevil":  {
+                      "id":  "Daredevil",
+                      "traits":  [
+                                     "Hero",
+                                     "City",
+                                     "Bio",
+                                     "Brawler",
+                                     "Defender",
+                                     "Shadowland",
+                                     "DaringWarrior"
+                                 ]
+                  },
+    "Daredevil (Modern)":  {
+                               "id":  "DaredevilModern",
+                               "traits":  [
+                                              "Hero",
+                                              "City",
+                                              "Skill",
+                                              "Protector",
+                                              "Vigilante"
+                                          ]
+                           },
+    "Dark Beast":  {
+                       "id":  "DarkBeast",
+                       "traits":  [
+                                      "Villain",
+                                      "Global",
+                                      "Mutant",
+                                      "Controller",
+                                      "Deathseed"
+                                  ]
+                   },
+    "Darkhawk":  {
+                     "id":  "Darkhawk",
+                     "traits":  [
+                                    "Hero",
+                                    "Global",
+                                    "Tech",
+                                    "Blaster",
+                                    "Pegasus"
+                                ]
+                 },
+    "Darkstar":  {
+                     "id":  "Darkstar",
+                     "traits":  [
+                                    "Villain",
+                                    "Global",
+                                    "Mutant",
+                                    "Support",
+                                    "WinterGuard"
+                                ]
+                 },
+    "Dazzler":  {
+                    "id":  "Dazzler",
+                    "traits":  [
+                                   "Hero",
+                                   "Global",
+                                   "Mutant",
+                                   "Controller",
+                                   "Unlimited"
+                               ]
+                },
+    "Deadpool":  {
+                     "id":  "Deadpool",
+                     "traits":  [
+                                    "Hero",
+                                    "Global",
+                                    "Mutant",
+                                    "Brawler",
+                                    "Xforce",
+                                    "Mercenary",
+                                    "MercsForMoney",
+                                    "Retcon"
+                                ]
+                 },
+    "Deathlok":  {
+                     "id":  "Deathlok",
+                     "traits":  [
+                                    "Hero",
+                                    "Global",
+                                    "Tech",
+                                    "Blaster",
+                                    "BionicAvenger"
+                                ]
+                 },
+    "Deathpool":  {
+                      "id":  "Deathpool",
+                      "traits":  [
+                                     "Hero",
+                                     "Cosmic",
+                                     "Mystic",
+                                     "Brawler",
+                                     "NewWarrior",
+                                     "Mercenary",
+                                     "MercsForMoney"
+                                 ]
+                  },
+    "Doctor Octopus":  {
+                           "id":  "DoctorOctopus",
+                           "traits":  [
+                                          "Villain",
+                                          "City",
+                                          "Tech",
+                                          "Support",
+                                          "SpiderVerse",
+                                          "SinisterSix",
+                                          "Legendary",
+                                          "SuperiorSix"
+                                      ]
+                       },
+    "Doctor Strange":  {
+                           "id":  "DoctorStrange",
+                           "traits":  [
+                                          "Hero",
+                                          "Cosmic",
+                                          "Mystic",
+                                          "Support",
+                                          "Supernatural",
+                                          "SecretDefender",
+                                          "Astral"
+                                      ]
+                       },
+    "Doctor Voodoo":  {
+                          "id":  "DoctorVoodoo",
+                          "traits":  [
+                                         "Hero",
+                                         "Global",
+                                         "Support",
+                                         "Mystic",
+                                         "DarkHunter"
+                                     ]
+                      },
+    "Domino":  {
+                   "id":  "Domino",
+                   "traits":  [
+                                  "Hero",
+                                  "Global",
+                                  "Mutant",
+                                  "Controller",
+                                  "Xforce",
+                                  "SecretWarrior"
+                              ]
+               },
+    "Doctor Doom":  {
+                        "id":  "Doom",
+                        "traits":  [
+                                       "Villain",
+                                       "Global",
+                                       "Tech",
+                                       "Mystic",
+                                       "Controller",
+                                       "Mythic",
+                                       "DARK_PROMOTION"
+                                   ]
+                    },
+    "Dormammu":  {
+                     "id":  "Dormammu",
+                     "traits":  [
+                                    "Villain",
+                                    "Cosmic",
+                                    "Mystic",
+                                    "Support",
+                                    "Mythic",
+                                    "DARK_PROMOTION"
+                                ]
+                 },
+    "Drax":  {
+                 "id":  "Drax",
+                 "traits":  [
+                                "Hero",
+                                "Cosmic",
+                                "Bio",
+                                "Protector",
+                                "GotG"
+                            ]
+             },
+    "Ebony Maw":  {
+                      "id":  "EbonyMaw",
+                      "traits":  [
+                                     "Villain",
+                                     "Cosmic",
+                                     "Mystic",
+                                     "Support",
+                                     "BlackOrder",
+                                     "Legendary"
+                                 ]
+                  },
+    "Echo":  {
+                 "id":  "Echo",
+                 "traits":  [
+                                "Hero",
+                                "Global",
+                                "Skill",
+                                "Brawler",
+                                "YoungAvenger"
+                            ]
+             },
+    "Eclipse":  {
+                    "id":  "Eclipse",
+                    "traits":  [
+                                   "Hero",
+                                   "Global",
+                                   "Mystic",
+                                   "Protector",
+                                   "DaringWarrior"
+                               ]
+                },
+    "Electro":  {
+                    "id":  "Electro",
+                    "traits":  [
+                                   "Villain",
+                                   "City",
+                                   "Bio",
+                                   "Blaster",
+                                   "SpiderVerse",
+                                   "SinisterSix"
+                               ]
+                },
+    "Elektra":  {
+                    "id":  "Elektra",
+                    "traits":  [
+                                   "Villain",
+                                   "City",
+                                   "Mystic",
+                                   "Skill",
+                                   "Brawler",
+                                   "Hand",
+                                   "Shadowland",
+                                   "Vigilante"
+                               ]
+                },
+    "Elsa Bloodstone":  {
+                            "id":  "ElsaBloodstone",
+                            "traits":  [
+                                           "Hero",
+                                           "Global",
+                                           "Mystic",
+                                           "Blaster",
+                                           "Supernatural",
+                                           "DarkHunter",
+                                           "Brimstone"
+                                       ]
+                        },
+    "Emma Frost":  {
+                       "id":  "EmmaFrost",
+                       "traits":  [
+                                      "Villain",
+                                      "Global",
+                                      "Mutant",
+                                      "Controller",
+                                      "HellfireClub"
+                                  ]
+                   },
+    "Emma Frost (X-Men)":  {
+                               "id":  "EmmaFrostXMen",
+                               "traits":  [
+                                              "Hero",
+                                              "Global",
+                                              "Mutant",
+                                              "Support",
+                                              "Xmen",
+                                              "Astral"
+                                          ]
+                           },
+    "Falcon":  {
+                   "id":  "Falcon",
+                   "traits":  [
+                                  "Hero",
+                                  "Global",
+                                  "Tech",
+                                  "Blaster",
+                                  "PowerArmor",
+                                  "MightyAvenger",
+                                  "UncannyAvenger"
+                              ]
+               },
+    "Falcon (Joaquin)":  {
+                             "id":  "FalconJoaquin",
+                             "traits":  [
+                                            "Hero",
+                                            "Global",
+                                            "Tech",
+                                            "Support",
+                                            "Liberty"
+                                        ]
+                         },
+    "Fantomex":  {
+                     "id":  "Fantomex",
+                     "traits":  [
+                                    "Hero",
+                                    "Global",
+                                    "Mutant",
+                                    "Blaster",
+                                    "Unlimited"
+                                ]
+                 },
+    "Firestar":  {
+                     "id":  "Firestar",
+                     "traits":  [
+                                    "Hero",
+                                    "City",
+                                    "Mutant",
+                                    "Blaster",
+                                    "NewWarrior"
+                                ]
+                 },
+    "Forge":  {
+                  "id":  "Forge",
+                  "traits":  [
+                                 "Hero",
+                                 "Global",
+                                 "Mutant",
+                                 "Support",
+                                 "XTreme"
+                             ]
+              },
+    "Franklin Richards":  {
+                              "id":  "FranklinRichards",
+                              "traits":  [
+                                             "Hero",
+                                             "Cosmic",
+                                             "Bio",
+                                             "Controller",
+                                             "FantasticFourMCU"
+                                         ]
+                          },
+    "Gambit":  {
+                   "id":  "Gambit",
+                   "traits":  [
+                                  "Hero",
+                                  "Global",
+                                  "Mutant",
+                                  "Blaster",
+                                  "Unlimited",
+                                  "XTreme"
+                              ]
+               },
+    "Gamora":  {
+                   "id":  "Gamora",
+                   "traits":  [
+                                  "Hero",
+                                  "Cosmic",
+                                  "Skill",
+                                  "Brawler",
+                                  "GotG",
+                                  "InfinityWatch"
+                              ]
+               },
+    "Ghost":  {
+                  "id":  "Ghost",
+                  "traits":  [
+                                 "Villain",
+                                 "Global",
+                                 "Bio",
+                                 "Tech",
+                                 "Controller",
+                                 "PymTech",
+                                 "Thunderbolt"
+                             ]
+              },
+    "Ghost Rider":  {
+                        "id":  "GhostRider",
+                        "traits":  [
+                                       "Hero",
+                                       "City",
+                                       "Mystic",
+                                       "Brawler",
+                                       "Supernatural",
+                                       "DarkHunter"
+                                   ]
+                    },
+    "Ghost Rider (Robbie)":  {
+                                 "id":  "GhostRiderRobbie",
+                                 "traits":  [
+                                                "Hero",
+                                                "City",
+                                                "Mystic",
+                                                "Blaster",
+                                                "SecretDefender"
+                                            ]
+                             },
+    "Ghost-Spider":  {
+                         "id":  "GhostSpider",
+                         "traits":  [
+                                        "Hero",
+                                        "City",
+                                        "Bio",
+                                        "Skill",
+                                        "Controller",
+                                        "SpiderVerse",
+                                        "WebWarrior",
+                                        "SpiderSociety"
+                                    ]
+                     },
+    "Gladiator":  {
+                      "id":  "Gladiator",
+                      "traits":  [
+                                     "Villain",
+                                     "Cosmic",
+                                     "Bio",
+                                     "Protector",
+                                     "Annihilator"
+                                 ]
+                  },
+    "Gorr":  {
+                 "id":  "Gorr",
+                 "traits":  [
+                                "Villain",
+                                "Cosmic",
+                                "Bio",
+                                "Controller",
+                                "Annihilator",
+                                "Symbiote"
+                            ]
+             },
+    "Graviton":  {
+                     "id":  "Graviton",
+                     "traits":  [
+                                    "Villain",
+                                    "Global",
+                                    "Bio",
+                                    "Controller",
+                                    "Aim"
+                                ]
+                 },
+    "Green Goblin (Classic)":  {
+                                   "id":  "GreenGoblinGlider",
+                                   "traits":  [
+                                                  "Villain",
+                                                  "City",
+                                                  "Tech",
+                                                  "Controller",
+                                                  "SpiderVerse",
+                                                  "SinisterSix",
+                                                  "SuperiorSix",
+                                                  "Legendary",
+                                                  "DARK_PROMOTION"
+                                              ]
+                               },
+    "Groot":  {
+                  "id":  "Groot",
+                  "traits":  [
+                                 "Hero",
+                                 "Cosmic",
+                                 "Bio",
+                                 "Support",
+                                 "GotG",
+                                 "Starjammer"
+                             ]
+              },
+    "Guardian":  {
+                     "id":  "Guardian",
+                     "traits":  [
+                                    "Hero",
+                                    "Global",
+                                    "Tech",
+                                    "Brawler",
+                                    "AlphaFlight"
+                                ]
+                 },
+    "Gwenom":  {
+                   "id":  "Gwenom",
+                   "traits":  [
+                                  "Hero",
+                                  "City",
+                                  "Bio",
+                                  "Brawler",
+                                  "SpiderVerse",
+                                  "Symbiote",
+                                  "HiveMind"
+                              ]
+               },
+    "Gwenpool":  {
+                     "id":  "Gwenpool",
+                     "traits":  [
+                                    "Hero",
+                                    "City",
+                                    "Mystic",
+                                    "Brawler",
+                                    "NewWarrior",
+                                    "Retcon"
+                                ]
+                 },
+    "Hand Assassin":  {
+                          "id":  "HandControl_HealBlock",
+                          "traits":  [
+                                         "Villain",
+                                         "City",
+                                         "Mystic",
+                                         "Controller",
+                                         "Hand",
+                                         "Minion"
+                                     ]
+                      },
+    "Hand Blademaster":  {
+                             "id":  "HandDmg_Bonus",
+                             "traits":  [
+                                            "Villain",
+                                            "City",
+                                            "Skill",
+                                            "Brawler",
+                                            "Hand",
+                                            "Minion"
+                                        ]
+                         },
+    "Hand Archer":  {
+                        "id":  "HandDmg_Unbuff",
+                        "traits":  [
+                                       "Villain",
+                                       "City",
+                                       "Skill",
+                                       "Blaster",
+                                       "Hand",
+                                       "Minion"
+                                   ]
+                    },
+    "Hand Sorceress":  {
+                           "id":  "HandSupport_Heal",
+                           "traits":  [
+                                          "Villain",
+                                          "City",
+                                          "Mystic",
+                                          "Support",
+                                          "Hand",
+                                          "Minion"
+                                      ]
+                       },
+    "Hand Sentry":  {
+                        "id":  "HandTank_Stealth",
+                        "traits":  [
+                                       "Villain",
+                                       "City",
+                                       "Mystic",
+                                       "Protector",
+                                       "Hand",
+                                       "Minion"
+                                   ]
+                    },
+    "Hank Pym":  {
+                     "id":  "HankPym",
+                     "traits":  [
+                                    "Hero",
+                                    "Global",
+                                    "Tech",
+                                    "Support",
+                                    "PymTech",
+                                    "Avenger",
+                                    "Illuminati"
+                                ]
+                 },
+    "Havok":  {
+                  "id":  "Havok",
+                  "traits":  [
+                                 "Hero",
+                                 "Cosmic",
+                                 "Mutant",
+                                 "Blaster",
+                                 "Xmen",
+                                 "Starjammer"
+                             ]
+              },
+    "Hawkeye":  {
+                    "id":  "Hawkeye",
+                    "traits":  [
+                                   "Hero",
+                                   "Global",
+                                   "Skill",
+                                   "Controller",
+                                   "Shield",
+                                   "Wave1Avenger"
+                               ]
+                },
+    "Heimdall":  {
+                     "id":  "Heimdall",
+                     "traits":  [
+                                    "Hero",
+                                    "Cosmic",
+                                    "Mystic",
+                                    "Brawler",
+                                    "Asgard"
+                                ]
+                 },
+    "Hela":  {
+                 "id":  "Hela",
+                 "traits":  [
+                                "Villain",
+                                "Cosmic",
+                                "Mystic",
+                                "Controller",
+                                "Asgard",
+                                "Undying"
+                            ]
+             },
+    "Hellcat":  {
+                    "id":  "Hellcat",
+                    "traits":  [
+                                   "Hero",
+                                   "Global",
+                                   "Skill",
+                                   "Brawler",
+                                   "Brimstone"
+                               ]
+                },
+    "Hellverine":  {
+                       "id":  "Hellverine",
+                       "traits":  [
+                                      "Villain",
+                                      "Cosmic",
+                                      "Mystic",
+                                      "Brawler",
+                                      "Accursed"
+                                  ]
+                   },
+    "Hercules":  {
+                     "id":  "Hercules",
+                     "traits":  [
+                                    "Hero",
+                                    "Global",
+                                    "Mystic",
+                                    "Protector",
+                                    "MightyAvenger",
+                                    "UncannyAvenger"
+                                ]
+                 },
+    "Hit-Monkey":  {
+                       "id":  "HitMonkey",
+                       "traits":  [
+                                      "Hero",
+                                      "City",
+                                      "Skill",
+                                      "Blaster",
+                                      "Vigilante"
+                                  ]
+                   },
+    "Hobgoblin":  {
+                      "id":  "Hobgoblin",
+                      "traits":  [
+                                     "Villain",
+                                     "City",
+                                     "Tech",
+                                     "Controller",
+                                     "SpiderVerse",
+                                     "SinisterSix",
+                                     "InsidiousSix"
+                                 ]
+                  },
+    "Howard The Duck":  {
+                            "id":  "HowardTheDuck",
+                            "traits":  [
+                                           "Hero",
+                                           "Cosmic",
+                                           "Tech",
+                                           "Blaster",
+                                           "Starjammer"
+                                       ]
+                        },
+    "Hulk":  {
+                 "id":  "Hulk",
+                 "traits":  [
+                                "Hero",
+                                "Global",
+                                "Bio",
+                                "Protector",
+                                "Wave1Avenger",
+                                "Gamma"
+                            ]
+             },
+    "Hulkbuster":  {
+                       "id":  "Hulkbuster",
+                       "traits":  [
+                                      "Hero",
+                                      "Global",
+                                      "Tech",
+                                      "Protector",
+                                      "BionicAvenger"
+                                  ]
+                   },
+    "Human Torch":  {
+                        "id":  "HumanTorch",
+                        "traits":  [
+                                       "Hero",
+                                       "Cosmic",
+                                       "Bio",
+                                       "Blaster",
+                                       "FantasticFourMCU"
+                                   ]
+                    },
+    "Hydra Grenadier":  {
+                            "id":  "HydraDmg_AoE",
+                            "traits":  [
+                                           "Villain",
+                                           "Global",
+                                           "Tech",
+                                           "Blaster",
+                                           "Hydra",
+                                           "Minion"
+                                       ]
+                        },
+    "Hydra Rifle Trooper":  {
+                                "id":  "HydraDmg_Buff",
+                                "traits":  [
+                                               "Villain",
+                                               "Global",
+                                               "Tech",
+                                               "Blaster",
+                                               "Hydra",
+                                               "Minion"
+                                           ]
+                            },
+    "Hydra Sniper":  {
+                         "id":  "HydraDmg_Single",
+                         "traits":  [
+                                        "Villain",
+                                        "Global",
+                                        "Tech",
+                                        "Blaster",
+                                        "Hydra",
+                                        "Minion"
+                                    ]
+                     },
+    "Hydra Scientist":  {
+                            "id":  "HydraSupport_Heal",
+                            "traits":  [
+                                           "Villain",
+                                           "Global",
+                                           "Skill",
+                                           "Support",
+                                           "Hydra",
+                                           "Minion"
+                                       ]
+                        },
+    "Hydra Armored Guard":  {
+                                "id":  "HydraTank_Taunt",
+                                "traits":  [
+                                               "Villain",
+                                               "Global",
+                                               "Tech",
+                                               "Protector",
+                                               "Hydra",
+                                               "Minion"
+                                           ]
+                            },
+    "Hyperion":  {
+                     "id":  "Hyperion",
+                     "traits":  [
+                                    "Hero",
+                                    "Cosmic",
+                                    "Bio",
+                                    "Protector",
+                                    "Eternal",
+                                    "Thunderbolt"
+                                ]
+                 },
+    "Iceman":  {
+                   "id":  "Iceman",
+                   "traits":  [
+                                  "Hero",
+                                  "Global",
+                                  "Mutant",
+                                  "Controller",
+                                  "Astonishing"
+                              ]
+               },
+    "Ikaris":  {
+                   "id":  "Ikaris",
+                   "traits":  [
+                                  "Hero",
+                                  "Cosmic",
+                                  "Mystic",
+                                  "Blaster",
+                                  "Eternal"
+                              ]
+               },
+    "Invisible Woman":  {
+                            "id":  "InvisibleWoman",
+                            "traits":  [
+                                           "Hero",
+                                           "Cosmic",
+                                           "Bio",
+                                           "Protector",
+                                           "FantasticFour",
+                                           "MightyAvenger",
+                                           "Legendary"
+                                       ]
+                        },
+    "Invisible Woman (MCU)":  {
+                                  "id":  "InvisibleWomanMCU",
+                                  "traits":  [
+                                                 "Hero",
+                                                 "Cosmic",
+                                                 "Bio",
+                                                 "Brawler",
+                                                 "FantasticFourMCU"
+                                             ]
+                              },
+    "Iron Fist":  {
+                      "id":  "IronFist",
+                      "traits":  [
+                                     "Hero",
+                                     "City",
+                                     "Mystic",
+                                     "Brawler",
+                                     "Defender",
+                                     "HeroesForHire",
+                                     "ImmortalWeapon"
+                                 ]
+                  },
+    "Iron Fist (WWII)":  {
+                             "id":  "IronFistOrson",
+                             "traits":  [
+                                            "Hero",
+                                            "Global",
+                                            "Skill",
+                                            "Mystic",
+                                            "Support",
+                                            "Invader",
+                                            "ImmortalWeapon"
+                                        ]
+                         },
+    "Ironheart":  {
+                      "id":  "Ironheart",
+                      "traits":  [
+                                     "Hero",
+                                     "Global",
+                                     "Tech",
+                                     "Blaster",
+                                     "PowerArmor",
+                                     "AbsoluteAForce"
+                                 ]
+                  },
+    "Ironheart (MKII)":  {
+                             "id":  "IronheartMCU",
+                             "traits":  [
+                                            "Hero",
+                                            "Global",
+                                            "Tech",
+                                            "Controller",
+                                            "Pegasus"
+                                        ]
+                         },
+    "Iron Man":  {
+                     "id":  "IronMan",
+                     "traits":  [
+                                    "Hero",
+                                    "Global",
+                                    "Tech",
+                                    "Blaster",
+                                    "Wave1Avenger",
+                                    "PowerArmor",
+                                    "BionicAvenger",
+                                    "Illuminati",
+                                    "Legendary"
+                                ]
+                 },
+    "Iron Man (Infinity War)":  {
+                                    "id":  "IronManInfinityWar",
+                                    "traits":  [
+                                                   "Hero",
+                                                   "Global",
+                                                   "Tech",
+                                                   "Brawler",
+                                                   "Avenger",
+                                                   "Pegasus"
+                                               ]
+                                },
+    "Iron Patriot":  {
+                         "id":  "IronPatriot",
+                         "traits":  [
+                                        "Villain",
+                                        "Global",
+                                        "Tech",
+                                        "Blaster",
+                                        "Cabal"
+                                    ]
+                     },
+    "Mighty Thor":  {
+                        "id":  "JaneThor",
+                        "traits":  [
+                                       "Hero",
+                                       "Cosmic",
+                                       "Mystic",
+                                       "Controller",
+                                       "Asgard"
+                                   ]
+                    },
+    "Jean Grey":  {
+                      "id":  "JeanGrey",
+                      "traits":  [
+                                     "Hero",
+                                     "Global",
+                                     "Mutant",
+                                     "Support",
+                                     "Xmen",
+                                     "ImmortalXMen",
+                                     "UncannyAvenger"
+                                 ]
+                  },
+    "Jeff the Land Shark":  {
+                                "id":  "JeffTheLandShark",
+                                "traits":  [
+                                               "Hero",
+                                               "Global",
+                                               "Bio",
+                                               "Controller",
+                                               "Retcon"
+                                           ]
+                            },
+    "Jessica Jones":  {
+                          "id":  "JessicaJones",
+                          "traits":  [
+                                         "Hero",
+                                         "City",
+                                         "Bio",
+                                         "Controller",
+                                         "Defender",
+                                         "AForce",
+                                         "DaringWarrior"
+                                     ]
+                      },
+    "Jubilee":  {
+                    "id":  "Jubilee",
+                    "traits":  [
+                                   "Hero",
+                                   "Global",
+                                   "Mutant",
+                                   "Controller",
+                                   "Astonishing",
+                                   "Legendary"
+                               ]
+                },
+    "Juggernaut":  {
+                       "id":  "Juggernaut",
+                       "traits":  [
+                                      "Villain",
+                                      "Global",
+                                      "Mystic",
+                                      "Protector",
+                                      "Brotherhood",
+                                      "Accursed"
+                                  ]
+                   },
+    "Kahhori":  {
+                    "id":  "Kahhori",
+                    "traits":  [
+                                   "Hero",
+                                   "Cosmic",
+                                   "Mystic",
+                                   "Controller",
+                                   "AbsoluteAForce"
+                               ]
+                },
+    "Ms. Marvel (Hard Light)":  {
+                                    "id":  "KamalaKhan",
+                                    "traits":  [
+                                                   "Hero",
+                                                   "City",
+                                                   "Mutant",
+                                                   "Protector",
+                                                   "SecretDefender"
+                                               ]
+                                },
+    "Kang the Conqueror":  {
+                               "id":  "KangTheConqueror",
+                               "traits":  [
+                                              "Villain",
+                                              "Cosmic",
+                                              "Tech",
+                                              "Blaster",
+                                              "MastersOfEvil"
+                                          ]
+                           },
+    "Karnak":  {
+                   "id":  "Karnak",
+                   "traits":  [
+                                  "Hero",
+                                  "Cosmic",
+                                  "Skill",
+                                  "Controller",
+                                  "Inhuman"
+                              ]
+               },
+    "Kate Bishop":  {
+                        "id":  "KateBishop",
+                        "traits":  [
+                                       "Hero",
+                                       "Global",
+                                       "Tech",
+                                       "Controller",
+                                       "YoungAvenger"
+                                   ]
+                    },
+    "Killmonger":  {
+                       "id":  "Killmonger",
+                       "traits":  [
+                                      "Villain",
+                                      "Global",
+                                      "Skill",
+                                      "Blaster",
+                                      "Wakanda",
+                                      "Mercenary",
+                                      "Military"
+                                  ]
+                   },
+    "Kingpin":  {
+                    "id":  "Kingpin",
+                    "traits":  [
+                                   "Villain",
+                                   "City",
+                                   "Skill",
+                                   "Protector",
+                                   "SpiderVerse",
+                                   "Underworld"
+                               ]
+                },
+    "Kitty Pryde":  {
+                        "id":  "KittyPryde",
+                        "traits":  [
+                                       "Hero",
+                                       "Global",
+                                       "Mutant",
+                                       "Protector",
+                                       "Astonishing"
+                                   ]
+                    },
+    "Knull":  {
+                  "id":  "Knull",
+                  "traits":  [
+                                 "Villain",
+                                 "Cosmic",
+                                 "Mystic",
+                                 "Controller",
+                                 "Symbiote"
+                             ]
+              },
+    "Korath the Pursuer":  {
+                               "id":  "Korath",
+                               "traits":  [
+                                              "Villain",
+                                              "Cosmic",
+                                              "Tech",
+                                              "Blaster",
+                                              "Kree",
+                                              "Mercenary"
+                                          ]
+                           },
+    "Korg":  {
+                 "id":  "Korg",
+                 "traits":  [
+                                "Hero",
+                                "Cosmic",
+                                "Bio",
+                                "Protector",
+                                "Knowhere"
+                            ]
+             },
+    "Kraven the Hunter":  {
+                              "id":  "KravenTheHunter",
+                              "traits":  [
+                                             "Villain",
+                                             "City",
+                                             "Skill",
+                                             "Brawler",
+                                             "SpiderVerse",
+                                             "SuperiorSix",
+                                             "SinisterSix"
+                                         ]
+                          },
+    "Kree Noble":  {
+                       "id":  "KreeControl_Assist",
+                       "traits":  [
+                                      "Villain",
+                                      "Cosmic",
+                                      "Bio",
+                                      "Controller",
+                                      "Kree",
+                                      "Minion"
+                                  ]
+                   },
+    "Kree Cyborg":  {
+                        "id":  "KreeDmg_Offense",
+                        "traits":  [
+                                       "Villain",
+                                       "Cosmic",
+                                       "Tech",
+                                       "Blaster",
+                                       "Kree",
+                                       "Minion"
+                                   ]
+                    },
+    "Kree Reaper":  {
+                        "id":  "KreeDmg_Speed",
+                        "traits":  [
+                                       "Villain",
+                                       "Cosmic",
+                                       "Bio",
+                                       "Brawler",
+                                       "Kree",
+                                       "Minion"
+                                   ]
+                    },
+    "Kree Oracle":  {
+                        "id":  "KreeSupport_HoT",
+                        "traits":  [
+                                       "Villain",
+                                       "Cosmic",
+                                       "Tech",
+                                       "Support",
+                                       "Kree",
+                                       "Minion"
+                                   ]
+                    },
+    "Kree Royal Guard":  {
+                             "id":  "KreeTank_Counter",
+                             "traits":  [
+                                            "Villain",
+                                            "Cosmic",
+                                            "Bio",
+                                            "Protector",
+                                            "Kree",
+                                            "Minion"
+                                        ]
+                         },
+    "Lady Bullseye":  {
+                          "id":  "LadyBullseye",
+                          "traits":  [
+                                         "Villain",
+                                         "Global",
+                                         "Mystic",
+                                         "Brawler",
+                                         "ImmortalWeapon",
+                                         "Thunderbolt",
+                                         "Hand"
+                                     ]
+                      },
+    "Lady Deathstrike":  {
+                             "id":  "LadyDeathstrike",
+                             "traits":  [
+                                            "Villain",
+                                            "Global",
+                                            "Tech",
+                                            "Brawler",
+                                            "WeaponX",
+                                            "Orchis"
+                                        ]
+                         },
+    "Lilandra":  {
+                     "id":  "Lilandra",
+                     "traits":  [
+                                    "Hero",
+                                    "Cosmic",
+                                    "Skill",
+                                    "Protector",
+                                    "Starjammer"
+                                ]
+                 },
+    "Living Mummy":  {
+                         "id":  "LivingMummy",
+                         "traits":  [
+                                        "Hero",
+                                        "Global",
+                                        "Mystic",
+                                        "Protector",
+                                        "Brimstone"
+                                    ]
+                     },
+    "Lizard":  {
+                   "id":  "Lizard",
+                   "traits":  [
+                                  "Villain",
+                                  "City",
+                                  "Bio",
+                                  "Protector",
+                                  "SpiderVerse",
+                                  "SinisterSix",
+                                  "SuperiorSix"
+                              ]
+               },
+    "Loki":  {
+                 "id":  "Loki",
+                 "traits":  [
+                                "Villain",
+                                "Cosmic",
+                                "Mystic",
+                                "Controller",
+                                "Asgard",
+                                "Bifrost"
+                            ]
+             },
+    "Loki (Teen)":  {
+                        "id":  "LokiTeen",
+                        "traits":  [
+                                       "Villain",
+                                       "Cosmic",
+                                       "Mystic",
+                                       "Support",
+                                       "Bifrost",
+                                       "Asgard"
+                                   ]
+                    },
+    "Longshot":  {
+                     "id":  "Longshot",
+                     "traits":  [
+                                    "Hero",
+                                    "Cosmic",
+                                    "Mutant",
+                                    "Blaster",
+                                    "XFactor"
+                                ]
+                 },
+    "Luke Cage":  {
+                      "id":  "LukeCage",
+                      "traits":  [
+                                     "Hero",
+                                     "City",
+                                     "Bio",
+                                     "Protector",
+                                     "Defender",
+                                     "HeroesForHire"
+                                 ]
+                  },
+    "Madelyne Pryor":  {
+                           "id":  "MadelynePryor",
+                           "traits":  [
+                                          "Villain",
+                                          "Global",
+                                          "Mutant",
+                                          "Controller",
+                                          "Marauders",
+                                          "HellfireClub"
+                                      ]
+                       },
+    "Maestro":  {
+                    "id":  "Maestro",
+                    "traits":  [
+
+                               ]
+                },
+    "Magik":  {
+                  "id":  "Magik",
+                  "traits":  [
+                                 "Hero",
+                                 "Cosmic",
+                                 "Mutant",
+                                 "Support",
+                                 "Uncanny",
+                                 "NewMutant"
+                             ]
+              },
+    "Magneto":  {
+                    "id":  "Magneto",
+                    "traits":  [
+                                   "Villain",
+                                   "Global",
+                                   "Controller",
+                                   "Mutant",
+                                   "Brotherhood",
+                                   "Deathseed",
+                                   "Legendary"
+                               ]
+                },
+    "Magneto (Phoenix Force)":  {
+                                    "id":  "MagnetoPhoenixForce",
+                                    "traits":  [
+                                                   "Villain",
+                                                   "Global",
+                                                   "Mutant",
+                                                   "Blaster",
+                                                   "PhoenixForce",
+                                                   "Epic"
+                                               ]
+                                },
+    "Man-Thing":  {
+                      "id":  "ManThing",
+                      "traits":  [
+                                     "Hero",
+                                     "Global",
+                                     "Mystic",
+                                     "Protector",
+                                     "Nightstalker"
+                                 ]
+                  },
+    "Mantis":  {
+                   "id":  "Mantis",
+                   "traits":  [
+                                  "Hero",
+                                  "Cosmic",
+                                  "Bio",
+                                  "Controller",
+                                  "GotG"
+                              ]
+               },
+    "Maria Hill":  {
+                       "id":  "MariaHill",
+                       "traits":  [
+                                      "Hero",
+                                      "Global",
+                                      "Skill",
+                                      "Support",
+                                      "Shield",
+                                      "SecretAvenger"
+                                  ]
+                   },
+    "M\u0027Baku":  {
+                        "id":  "MBaku",
+                        "traits":  [
+                                       "Hero",
+                                       "Global",
+                                       "Mystic",
+                                       "Protector",
+                                       "Wakanda"
+                                   ]
+                    },
+    "Medusa":  {
+                   "id":  "Medusa",
+                   "traits":  [
+                                  "Hero",
+                                  "Cosmic",
+                                  "Bio",
+                                  "Brawler",
+                                  "AbsoluteAForce",
+                                  "Inhuman"
+                              ]
+               },
+    "Mephisto":  {
+                     "id":  "Mephisto",
+                     "traits":  [
+                                    "Villain",
+                                    "Cosmic",
+                                    "Mystic",
+                                    "Protector",
+                                    "Mythic",
+                                    "DARK_PROMOTION"
+                                ]
+                 },
+    "Mercenary Soldier":  {
+                              "id":  "MercDmg_General",
+                              "traits":  [
+                                             "Villain",
+                                             "City",
+                                             "Skill",
+                                             "Blaster",
+                                             "Mercenary",
+                                             "Minion",
+                                             "Military"
+                                         ]
+                          },
+    "Mercenary Sniper":  {
+                             "id":  "MercDmg_Single",
+                             "traits":  [
+                                            "Villain",
+                                            "City",
+                                            "Tech",
+                                            "Blaster",
+                                            "Mercenary",
+                                            "Minion"
+                                        ]
+                         },
+    "Mercenary Lieutenant":  {
+                                 "id":  "MercSupport_Buffs",
+                                 "traits":  [
+                                                "Villain",
+                                                "City",
+                                                "Tech",
+                                                "Support",
+                                                "Mercenary",
+                                                "Minion"
+                                            ]
+                             },
+    "Mercenary Riot Guard":  {
+                                 "id":  "MercTank_Debuff",
+                                 "traits":  [
+                                                "Villain",
+                                                "City",
+                                                "Skill",
+                                                "Protector",
+                                                "Mercenary",
+                                                "Minion"
+                                            ]
+                             },
+    "Minn-Erva":  {
+                      "id":  "Minerva",
+                      "traits":  [
+                                     "Villain",
+                                     "Cosmic",
+                                     "Support",
+                                     "Tech",
+                                     "Kree"
+                                 ]
+                  },
+    "Misty Knight":  {
+                         "id":  "MistyKnight",
+                         "traits":  [
+                                        "Hero",
+                                        "City",
+                                        "Tech",
+                                        "Controller",
+                                        "HeroesForHire"
+                                    ]
+                     },
+    "Mockingbird":  {
+                        "id":  "Mockingbird",
+                        "traits":  [
+                                       "Hero",
+                                       "Global",
+                                       "Skill",
+                                       "Support",
+                                       "NewAvenger",
+                                       "Shield"
+                                   ]
+                    },
+    "Moondragon":  {
+                       "id":  "Moondragon",
+                       "traits":  [
+                                      "Hero",
+                                      "Cosmic",
+                                      "Skill",
+                                      "Support",
+                                      "InfinityWatch",
+                                      "Astral"
+                                  ]
+                   },
+    "Moon Girl":  {
+                      "id":  "MoonGirl",
+                      "traits":  [
+                                     "Hero",
+                                     "Global",
+                                     "Tech",
+                                     "Controller",
+                                     "Inhuman",
+                                     "AbsoluteAForce",
+                                     "Champion"
+                                 ]
+                  },
+    "Moon Knight":  {
+                        "id":  "MoonKnight",
+                        "traits":  [
+                                       "Hero",
+                                       "City",
+                                       "Mystic",
+                                       "Brawler",
+                                       "Shadowland",
+                                       "Nightstalker"
+                                   ]
+                    },
+    "Moonstone":  {
+                      "id":  "Moonstone",
+                      "traits":  [
+                                     "Villain",
+                                     "Global",
+                                     "Bio",
+                                     "Controller",
+                                     "MastersOfEvil"
+                                 ]
+                  },
+    "Morbius":  {
+                    "id":  "Morbius",
+                    "traits":  [
+                                   "Villain",
+                                   "City",
+                                   "Controller",
+                                   "Mystic",
+                                   "Vampire",
+                                   "SpiderVerse",
+                                   "DarkHunter"
+                               ]
+                },
+    "Morgan Le Fay":  {
+                          "id":  "MorganLeFay",
+                          "traits":  [
+                                         "Villain",
+                                         "Global",
+                                         "Mystic",
+                                         "Controller",
+                                         "Darkhold",
+                                         "Horseman",
+                                         "Legendary",
+                                         "DARK_PROMOTION"
+                                     ]
+                      },
+    "Mister Fantastic":  {
+                             "id":  "MrFantastic",
+                             "traits":  [
+                                            "Hero",
+                                            "Cosmic",
+                                            "Bio",
+                                            "Controller",
+                                            "FantasticFour",
+                                            "Illuminati"
+                                        ]
+                         },
+    "Mister Fantastic (MCU)":  {
+                                   "id":  "MrFantasticMCU",
+                                   "traits":  [
+                                                  "Hero",
+                                                  "Cosmic",
+                                                  "Bio",
+                                                  "Protector",
+                                                  "FantasticFourMCU"
+                                              ]
+                               },
+    "Mister Negative":  {
+                            "id":  "MrNegative",
+                            "traits":  [
+                                           "Villain",
+                                           "City",
+                                           "Mystic",
+                                           "Controller",
+                                           "SpiderVerse",
+                                           "Underworld"
+                                       ]
+                        },
+    "Mister Sinister":  {
+                            "id":  "MrSinister",
+                            "traits":  [
+                                           "Villain",
+                                           "Global",
+                                           "Mutant",
+                                           "Marauders",
+                                           "Support"
+                                       ]
+                        },
+    "Ms. Marvel":  {
+                       "id":  "MsMarvel",
+                       "traits":  [
+                                      "Hero",
+                                      "City",
+                                      "Bio",
+                                      "Brawler",
+                                      "Inhuman",
+                                      "YoungAvenger",
+                                      "Champion"
+                                  ]
+                   },
+    "Ms. Marvel (Classic)":  {
+                                 "id":  "MsMarvelClassic",
+                                 "traits":  [
+                                                "Hero",
+                                                "Cosmic",
+                                                "Bio",
+                                                "Support",
+                                                "Kree",
+                                                "AbsoluteAForce"
+                                            ]
+                             },
+    "Multiple Man":  {
+                         "id":  "MultipleMan",
+                         "traits":  [
+                                        "Hero",
+                                        "City",
+                                        "Mutant",
+                                        "Protector",
+                                        "XFactor"
+                                    ]
+                     },
+    "Mysterio":  {
+                     "id":  "Mysterio",
+                     "traits":  [
+                                    "Villain",
+                                    "City",
+                                    "Tech",
+                                    "Controller",
+                                    "SpiderVerse",
+                                    "SinisterSix"
+                                ]
+                 },
+    "Mystique":  {
+                     "id":  "Mystique",
+                     "traits":  [
+                                    "Villain",
+                                    "Global",
+                                    "Mutant",
+                                    "Controller",
+                                    "Brotherhood",
+                                    "Marauders"
+                                ]
+                 },
+    "Nakia":  {
+                  "id":  "Nakia",
+                  "traits":  [
+                                 "Hero",
+                                 "Global",
+                                 "Skill",
+                                 "Controller",
+                                 "Wakanda",
+                                 "WarDog"
+                             ]
+              },
+    "Namor":  {
+                  "id":  "Namor",
+                  "traits":  [
+                                 "Villain",
+                                 "Global",
+                                 "Mutant",
+                                 "Brawler",
+                                 "Cabal"
+                             ]
+              },
+    "Nebula":  {
+                   "id":  "Nebula",
+                   "traits":  [
+                                  "Villain",
+                                  "Cosmic",
+                                  "Tech",
+                                  "Brawler",
+                                  "InfinityWatch",
+                                  "GotG"
+                              ]
+               },
+    "Negasonic":  {
+                      "id":  "Negasonic",
+                      "traits":  [
+                                     "Hero",
+                                     "Global",
+                                     "Mutant",
+                                     "Blaster",
+                                     "Xforce",
+                                     "SecretWarrior"
+                                 ]
+                  },
+    "Nemesis":  {
+                    "id":  "Nemesis",
+                    "traits":  [
+                                   "Villain",
+                                   "Global",
+                                   "Mutant",
+                                   "Support",
+                                   "Deathseed"
+                               ]
+                },
+    "Nick Fury":  {
+                      "id":  "NickFury",
+                      "traits":  [
+                                     "Hero",
+                                     "Global",
+                                     "Skill",
+                                     "Support",
+                                     "Avenger",
+                                     "Shield",
+                                     "Legendary",
+                                     "Invader"
+                                 ]
+                  },
+    "Nico Minoru":  {
+                        "id":  "NicoMinoru",
+                        "traits":  [
+                                       "Hero",
+                                       "City",
+                                       "Mystic",
+                                       "Controller",
+                                       "AForce"
+                                   ]
+                    },
+    "Nightcrawler":  {
+                         "id":  "Nightcrawler",
+                         "traits":  [
+                                        "Hero",
+                                        "Global",
+                                        "Mutant",
+                                        "Brawler",
+                                        "XTreme"
+                                    ]
+                     },
+    "Night Nurse":  {
+                        "id":  "NightNurse",
+                        "traits":  [
+                                       "Hero",
+                                       "City",
+                                       "Skill",
+                                       "Support",
+                                       "Shadowland"
+                                   ]
+                    },
+    "Night Thrasher":  {
+                           "id":  "NightThrasher",
+                           "traits":  [
+                                          "Hero",
+                                          "City",
+                                          "Tech",
+                                          "Controller",
+                                          "DaringWarrior"
+                                      ]
+                       },
+    "Nimrod":  {
+                   "id":  "Nimrod",
+                   "traits":  [
+                                  "Villain",
+                                  "Global",
+                                  "Tech",
+                                  "Blaster",
+                                  "Orchis"
+                              ]
+               },
+    "Nobu":  {
+                 "id":  "Nobu",
+                 "traits":  [
+                                "Villain",
+                                "City",
+                                "Mystic",
+                                "Controller",
+                                "Hand",
+                                "Underworld"
+                            ]
+             },
+    "Northstar":  {
+                      "id":  "Northstar",
+                      "traits":  [
+                                     "Hero",
+                                     "Global",
+                                     "Mutant",
+                                     "Controller",
+                                     "AlphaFlight"
+                                 ]
+                  },
+    "Nova":  {
+                 "id":  "Nova",
+                 "traits":  [
+                                "Hero",
+                                "Cosmic",
+                                "Bio",
+                                "Blaster",
+                                "Knowhere",
+                                "Legendary",
+                                "DARK_PROMOTION"
+                            ]
+             },
+    "Nova (Sam Alexander)":  {
+                                 "id":  "NovaSamAlexander",
+                                 "traits":  [
+                                                "Hero",
+                                                "Cosmic",
+                                                "Bio",
+                                                "Protector",
+                                                "Starjammer",
+                                                "Champion"
+                                            ]
+                             },
+    "Oath":  {
+                 "id":  "Oath",
+                 "traits":  [
+                                "Hero",
+                                "City",
+                                "Mystic",
+                                "Controller",
+                                "Vampire",
+                                "Nightstalker"
+                            ]
+             },
+    "Odin":  {
+                 "id":  "Odin",
+                 "traits":  [
+                                "Hero",
+                                "Cosmic",
+                                "Mystic",
+                                "Blaster",
+                                "Asgard",
+                                "Mythic",
+                                "DARK_PROMOTION"
+                            ]
+             },
+    "Okoye":  {
+                  "id":  "Okoye",
+                  "traits":  [
+                                 "Hero",
+                                 "Global",
+                                 "Skill",
+                                 "Controller",
+                                 "Wakanda",
+                                 "WarDog"
+                             ]
+              },
+    "Old Man Logan":  {
+                          "id":  "OldManLogan",
+                          "traits":  [
+                                         "Hero",
+                                         "Global",
+                                         "Mutant",
+                                         "Controller",
+                                         "Mercenary",
+                                         "Xmen",
+                                         "MercsForMoney",
+                                         "Legendary",
+                                         "DARK_PROMOTION"
+                                     ]
+                      },
+    "Omega Red":  {
+                      "id":  "OmegaRed",
+                      "traits":  [
+                                     "Villain",
+                                     "Global",
+                                     "Mutant",
+                                     "Controller",
+                                     "WeaponX",
+                                     "Legendary",
+                                     "WinterGuard"
+                                 ]
+                  },
+    "Omega Red (Phoenix Force)":  {
+                                      "id":  "OmegaRedPhoenix",
+                                      "traits":  [
+                                                     "Villain",
+                                                     "Global",
+                                                     "Mutant",
+                                                     "Brawler",
+                                                     "PhoenixForce",
+                                                     "Epic"
+                                                 ]
+                                  },
+    "Omega Sentinel":  {
+                           "id":  "OmegaSentinel",
+                           "traits":  [
+                                          "Villain",
+                                          "Global",
+                                          "Tech",
+                                          "Support",
+                                          "Orchis"
+                                      ]
+                       },
+    "Pandapool":  {
+                      "id":  "PandaPool",
+                      "traits":  [
+                                     "Hero",
+                                     "Global",
+                                     "Mutant",
+                                     "Protector",
+                                     "Mercenary",
+                                     "MercsForMoney"
+                                 ]
+                  },
+    "Patriot":  {
+                    "id":  "Patriot",
+                    "traits":  [
+                                   "Hero",
+                                   "Global",
+                                   "Bio",
+                                   "Brawler",
+                                   "Liberty"
+                               ]
+                },
+    "Peggy Carter":  {
+                         "id":  "PeggyCarter",
+                         "traits":  [
+                                        "Hero",
+                                        "Global",
+                                        "Skill",
+                                        "Controller",
+                                        "Liberty"
+                                    ]
+                     },
+    "Peni Parker":  {
+                        "id":  "PeniParker",
+                        "traits":  [
+                                       "Hero",
+                                       "City",
+                                       "Skill",
+                                       "Tech",
+                                       "Protector",
+                                       "SpiderVerse",
+                                       "SpiderSociety"
+                                   ]
+                    },
+    "Peter B. Parker":  {
+                            "id":  "PeterBParker",
+                            "traits":  [
+                                           "Hero",
+                                           "City",
+                                           "Bio",
+                                           "Skill",
+                                           "Support",
+                                           "SpiderVerse",
+                                           "SpiderSociety"
+                                       ]
+                        },
+    "Phantom Rider":  {
+                          "id":  "PhantomRider",
+                          "traits":  [
+                                         "Hero",
+                                         "City",
+                                         "Mystic",
+                                         "Blaster",
+                                         "SecretWarrior"
+                                     ]
+                      },
+    "Phoenix":  {
+                    "id":  "Phoenix",
+                    "traits":  [
+                                   "Hero",
+                                   "Global",
+                                   "Mutant",
+                                   "Controller",
+                                   "Uncanny",
+                                   "PhoenixForce",
+                                   "Legendary"
+                               ]
+                },
+    "Photon":  {
+                   "id":  "Photon",
+                   "traits":  [
+                                  "Hero",
+                                  "Cosmic",
+                                  "Bio",
+                                  "Blaster",
+                                  "AForce",
+                                  "SecretDefender"
+                              ]
+               },
+    "Phyla-Vell":  {
+                       "id":  "PhylaVell",
+                       "traits":  [
+                                      "Hero",
+                                      "Cosmic",
+                                      "Bio",
+                                      "Protector",
+                                      "InfinityWatch",
+                                      "Kree"
+                                  ]
+                   },
+    "Polaris":  {
+                    "id":  "Polaris",
+                    "traits":  [
+                                   "Hero",
+                                   "Global",
+                                   "Controller",
+                                   "Mutant",
+                                   "XFactor",
+                                   "ImmortalXMen"
+                               ]
+                },
+    "Proxima Midnight":  {
+                             "id":  "ProximaMidnight",
+                             "traits":  [
+                                            "Villain",
+                                            "Cosmic",
+                                            "Skill",
+                                            "Controller",
+                                            "BlackOrder"
+                                        ]
+                         },
+    "Psylocke":  {
+                     "id":  "Psylocke",
+                     "traits":  [
+                                    "Hero",
+                                    "Global",
+                                    "Mutant",
+                                    "Brawler",
+                                    "Uncanny",
+                                    "Deathseed"
+                                ]
+                 },
+    "Punisher":  {
+                     "id":  "Punisher",
+                     "traits":  [
+                                    "Hero",
+                                    "City",
+                                    "Skill",
+                                    "Blaster",
+                                    "Military",
+                                    "Vigilante"
+                                ]
+                 },
+    "Pyro":  {
+                 "id":  "Pyro",
+                 "traits":  [
+                                "Villain",
+                                "Global",
+                                "Mutant",
+                                "Blaster",
+                                "Brotherhood"
+                            ]
+             },
+    "Quake":  {
+                  "id":  "Quake",
+                  "traits":  [
+                                 "Hero",
+                                 "Global",
+                                 "Bio",
+                                 "Controller",
+                                 "Shield",
+                                 "Inhuman",
+                                 "SecretWarrior"
+                             ]
+              },
+    "Quasar":  {
+                   "id":  "Quasar",
+                   "traits":  [
+                                  "Hero",
+                                  "Cosmic",
+                                  "Mystic",
+                                  "Brawler",
+                                  "GalacticCouncil",
+                                  "Legendary",
+                                  "DARK_PROMOTION"
+                              ]
+               },
+    "Quicksilver":  {
+                        "id":  "Quicksilver",
+                        "traits":  [
+                                       "Hero",
+                                       "Global",
+                                       "Mystic",
+                                       "Brawler",
+                                       "DARK_PROMOTION"
+                                   ]
+                    },
+    "Rachel Summers":  {
+                           "id":  "RachelSummers",
+                           "traits":  [
+                                          "Hero",
+                                          "Global",
+                                          "Mutant",
+                                          "Blaster",
+                                          "HellfireClub",
+                                          "ImmortalXMen"
+                                      ]
+                       },
+    "Ravager Boomer":  {
+                           "id":  "RavagerDmg_AoE",
+                           "traits":  [
+                                          "Villain",
+                                          "Cosmic",
+                                          "Tech",
+                                          "Blaster",
+                                          "Ravager",
+                                          "Minion"
+                                      ]
+                       },
+    "Ravager Stitcher":  {
+                             "id":  "RavagerSupport_Heal",
+                             "traits":  [
+                                            "Villain",
+                                            "Cosmic",
+                                            "Tech",
+                                            "Support",
+                                            "Ravager",
+                                            "Minion"
+                                        ]
+                         },
+    "Ravager Bruiser":  {
+                            "id":  "RavagerTank_Taunt",
+                            "traits":  [
+                                           "Villain",
+                                           "Cosmic",
+                                           "Bio",
+                                           "Protector",
+                                           "Ravager",
+                                           "Minion"
+                                       ]
+                        },
+    "Red Goblin":  {
+                       "id":  "RedGoblin",
+                       "traits":  [
+                                      "Villain",
+                                      "City",
+                                      "Bio",
+                                      "Protector",
+                                      "SpiderVerse",
+                                      "Symbiote",
+                                      "HiveMind"
+                                  ]
+                   },
+    "Red Guardian":  {
+                         "id":  "RedGuardian",
+                         "traits":  [
+                                        "Hero",
+                                        "Global",
+                                        "Skill",
+                                        "Protector",
+                                        "Military",
+                                        "WinterGuard"
+                                    ]
+                     },
+    "Red Hulk":  {
+                     "id":  "RedHulk",
+                     "traits":  [
+                                    "Hero",
+                                    "Global",
+                                    "Bio",
+                                    "Brawler",
+                                    "Gamma",
+                                    "Horseman",
+                                    "Legendary",
+                                    "DARK_PROMOTION"
+                                ]
+                 },
+    "Red Skull":  {
+                      "id":  "RedSkull",
+                      "traits":  [
+                                     "Villain",
+                                     "Global",
+                                     "Bio",
+                                     "Controller",
+                                     "Hydra"
+                                 ]
+                  },
+    "Rescue":  {
+                   "id":  "Rescue",
+                   "traits":  [
+                                  "Hero",
+                                  "Global",
+                                  "Tech",
+                                  "Support",
+                                  "PowerArmor",
+                                  "Pegasus"
+                              ]
+               },
+    "Rhino":  {
+                  "id":  "Rhino",
+                  "traits":  [
+                                 "Villain",
+                                 "City",
+                                 "Bio",
+                                 "Protector",
+                                 "SpiderVerse",
+                                 "SinisterSix"
+                             ]
+              },
+    "Rocket Raccoon":  {
+                           "id":  "RocketRaccoon",
+                           "traits":  [
+                                          "Hero",
+                                          "Cosmic",
+                                          "Tech",
+                                          "Blaster",
+                                          "GotG",
+                                          "Starjammer"
+                                      ]
+                       },
+    "Rogue":  {
+                  "id":  "Rogue",
+                  "traits":  [
+                                 "Hero",
+                                 "Global",
+                                 "Mutant",
+                                 "Protector",
+                                 "Unlimited",
+                                 "Horseman",
+                                 "Legendary",
+                                 "DARK_PROMOTION"
+                             ]
+              },
+    "Ronan the Accuser":  {
+                              "id":  "Ronan",
+                              "traits":  [
+                                             "Villain",
+                                             "Cosmic",
+                                             "Mystic",
+                                             "Controller",
+                                             "Kree"
+                                         ]
+                          },
+    "Ronin":  {
+                  "id":  "Ronin",
+                  "traits":  [
+                                 "Hero",
+                                 "City",
+                                 "Skill",
+                                 "Brawler",
+                                 "NewAvenger"
+                             ]
+              },
+    "Sabretooth":  {
+                       "id":  "Sabretooth",
+                       "traits":  [
+                                      "Villain",
+                                      "Global",
+                                      "Mutant",
+                                      "Brawler",
+                                      "Brotherhood",
+                                      "Marauders",
+                                      "WeaponX"
+                                  ]
+                   },
+    "Captain America (Sam)":  {
+                                  "id":  "SamWilson",
+                                  "traits":  [
+                                                 "Hero",
+                                                 "Global",
+                                                 "Skill",
+                                                 "Protector",
+                                                 "SecretAvenger",
+                                                 "Liberty"
+                                             ]
+                              },
+    "Sasquatch":  {
+                      "id":  "Sasquatch",
+                      "traits":  [
+                                     "Hero",
+                                     "Global",
+                                     "Bio",
+                                     "Protector",
+                                     "AlphaFlight"
+                                 ]
+                  },
+    "Satana":  {
+                   "id":  "Satana",
+                   "traits":  [
+                                  "Villain",
+                                  "Cosmic",
+                                  "Mystic",
+                                  "Support",
+                                  "Accursed"
+                              ]
+               },
+    "Scarlet Spider":  {
+                           "id":  "ScarletSpider",
+                           "traits":  [
+                                          "Hero",
+                                          "City",
+                                          "Bio",
+                                          "Brawler",
+                                          "SpiderVerse",
+                                          "WebWarrior"
+                                      ]
+                       },
+    "Scarlet Witch":  {
+                          "id":  "ScarletWitch",
+                          "traits":  [
+                                         "Hero",
+                                         "Global",
+                                         "Mystic",
+                                         "Controller",
+                                         "Supernatural",
+                                         "Darkhold",
+                                         "MightyAvenger"
+                                     ]
+                      },
+    "Scientist Supreme":  {
+                              "id":  "ScientistSupreme",
+                              "traits":  [
+                                             "Villain",
+                                             "Global",
+                                             "Tech",
+                                             "Support",
+                                             "Aim",
+                                             "Orchis"
+                                         ]
+                          },
+    "Scorpion":  {
+                     "id":  "Scorpion",
+                     "traits":  [
+                                    "Villain",
+                                    "City",
+                                    "Tech",
+                                    "Brawler",
+                                    "SpiderVerse",
+                                    "SinisterSix",
+                                    "InsidiousSix",
+                                    "Infestation"
+                                ]
+                 },
+    "Scream":  {
+                   "id":  "Scream",
+                   "traits":  [
+                                  "Villain",
+                                  "City",
+                                  "Bio",
+                                  "Controller",
+                                  "SpiderVerse",
+                                  "Symbiote"
+                              ]
+               },
+    "Sebastian Shaw":  {
+                           "id":  "SebastianShaw",
+                           "traits":  [
+                                          "Villain",
+                                          "Global",
+                                          "Mutant",
+                                          "Protector",
+                                          "HellfireClub"
+                                      ]
+                       },
+    "Sentinel":  {
+                     "id":  "Sentinel",
+                     "traits":  [
+                                    "Villain",
+                                    "Global",
+                                    "Tech",
+                                    "Protector",
+                                    "Orchis"
+                                ]
+                 },
+    "Sentry":  {
+                   "id":  "Sentry",
+                   "traits":  [
+                                  "Hero",
+                                  "Global",
+                                  "Bio",
+                                  "Blaster"
+                              ]
+               },
+    "Sersi":  {
+                  "id":  "Sersi",
+                  "traits":  [
+                                 "Hero",
+                                 "Cosmic",
+                                 "Mystic",
+                                 "Controller",
+                                 "Eternal"
+                             ]
+              },
+    "Shadow King":  {
+                        "id":  "ShadowKing",
+                        "traits":  [
+                                       "Villain",
+                                       "Cosmic",
+                                       "Mutant",
+                                       "Controller",
+                                       "Astral",
+                                       "Legendary",
+                                       "DARK_PROMOTION"
+                                   ]
+                    },
+    "Shang-Chi":  {
+                      "id":  "ShangChi",
+                      "traits":  [
+                                     "Hero",
+                                     "City",
+                                     "Skill",
+                                     "Brawler",
+                                     "HeroesForHire"
+                                 ]
+                  },
+    "Sharon Carter":  {
+                          "id":  "SharonCarter",
+                          "traits":  [
+                                         "Hero",
+                                         "Global",
+                                         "Skill",
+                                         "Controller",
+                                         "SecretAvenger"
+                                     ]
+                      },
+    "Shatterstar":  {
+                        "id":  "Shatterstar",
+                        "traits":  [
+                                       "Hero",
+                                       "Cosmic",
+                                       "Mutant",
+                                       "Brawler",
+                                       "XFactor"
+                                   ]
+                    },
+    "She-Hulk":  {
+                     "id":  "SheHulk",
+                     "traits":  [
+                                    "Hero",
+                                    "City",
+                                    "Bio",
+                                    "Protector",
+                                    "Gamma",
+                                    "Retcon"
+                                ]
+                 },
+    "S.H.I.E.L.D. Assault":  {
+                                 "id":  "ShieldDmg_AoE",
+                                 "traits":  [
+                                                "Hero",
+                                                "Global",
+                                                "Skill",
+                                                "Blaster",
+                                                "Shield",
+                                                "Minion"
+                                            ]
+                             },
+    "S.H.I.E.L.D. Trooper":  {
+                                 "id":  "ShieldDmg_Defense",
+                                 "traits":  [
+                                                "Hero",
+                                                "Global",
+                                                "Skill",
+                                                "Blaster",
+                                                "Shield",
+                                                "Minion"
+                                            ]
+                             },
+    "S.H.I.E.L.D. Medic":  {
+                               "id":  "ShieldSupport_Heal",
+                               "traits":  [
+                                              "Hero",
+                                              "Global",
+                                              "Skill",
+                                              "Support",
+                                              "Shield",
+                                              "Minion"
+                                          ]
+                           },
+    "S.H.I.E.L.D. Operative":  {
+                                   "id":  "ShieldSupport_Stealth",
+                                   "traits":  [
+                                                  "Hero",
+                                                  "Global",
+                                                  "Skill",
+                                                  "Support",
+                                                  "Shield",
+                                                  "Minion"
+                                              ]
+                               },
+    "S.H.I.E.L.D. Security":  {
+                                  "id":  "ShieldTank_Stun",
+                                  "traits":  [
+                                                 "Hero",
+                                                 "Global",
+                                                 "Skill",
+                                                 "Protector",
+                                                 "Shield",
+                                                 "Minion"
+                                             ]
+                              },
+    "Shocker":  {
+                    "id":  "Shocker",
+                    "traits":  [
+                                   "Villain",
+                                   "City",
+                                   "Tech",
+                                   "Blaster",
+                                   "SpiderVerse",
+                                   "SinisterSix"
+                               ]
+                },
+    "Shuri":  {
+                  "id":  "Shuri",
+                  "traits":  [
+                                 "Hero",
+                                 "Global",
+                                 "Tech",
+                                 "Support",
+                                 "Wakanda",
+                                 "WarDog",
+                                 "Legendary"
+                             ]
+              },
+    "Sif":  {
+                "id":  "Sif",
+                "traits":  [
+                               "Hero",
+                               "Cosmic",
+                               "Skill",
+                               "Protector",
+                               "Asgard"
+                           ]
+            },
+    "Silver Sable":  {
+                         "id":  "SilverSable",
+                         "traits":  [
+                                        "Hero",
+                                        "City",
+                                        "Skill",
+                                        "Blaster",
+                                        "Mercenary",
+                                        "SpiderVerse",
+                                        "Vigilante"
+                                    ]
+                     },
+    "Silver Samurai":  {
+                           "id":  "SilverSamurai",
+                           "traits":  [
+                                          "Villain",
+                                          "Global",
+                                          "Mutant",
+                                          "Protector",
+                                          "WeaponX"
+                                      ]
+                       },
+    "Silver Surfer":  {
+                          "id":  "SilverSurfer",
+                          "traits":  [
+                                         "Hero",
+                                         "Cosmic",
+                                         "Mystic",
+                                         "Blaster",
+                                         "Annihilator"
+                                     ]
+                      },
+    "Songbird":  {
+                     "id":  "Songbird",
+                     "traits":  [
+                                    "Hero",
+                                    "Global",
+                                    "Bio",
+                                    "Blaster",
+                                    "Thunderbolt"
+                                ]
+                 },
+    "Speedball":  {
+                      "id":  "Speedball",
+                      "traits":  [
+                                     "Hero",
+                                     "Global",
+                                     "Bio",
+                                     "Brawler",
+                                     "DaringWarrior"
+                                 ]
+                  },
+    "Spider-Man":  {
+                       "id":  "SpiderMan",
+                       "traits":  [
+                                      "Hero",
+                                      "City",
+                                      "Bio",
+                                      "Brawler",
+                                      "SpiderVerse",
+                                      "WebWarrior"
+                                  ]
+                   },
+    "Spider-Man 2099":  {
+                            "id":  "SpiderMan2099",
+                            "traits":  [
+                                           "Hero",
+                                           "City",
+                                           "Bio",
+                                           "Controller",
+                                           "SpiderVerse",
+                                           "TangledWeb"
+                                       ]
+                        },
+    "Spider-Man (Big Time)":  {
+                                  "id":  "SpiderManBigTime",
+                                  "traits":  [
+                                                 "Hero",
+                                                 "City",
+                                                 "Tech",
+                                                 "Controller",
+                                                 "SpiderVerse",
+                                                 "Infestation",
+                                                 "DARK_PROMOTION"
+                                             ]
+                              },
+    "Spider-Man (Noir)":  {
+                              "id":  "SpiderManNoir",
+                              "traits":  [
+                                             "Hero",
+                                             "City",
+                                             "Mystic",
+                                             "Skill",
+                                             "Blaster",
+                                             "SpiderVerse",
+                                             "TangledWeb",
+                                             "SpiderSociety"
+                                         ]
+                          },
+    "Spider-Man (Pavitr)":  {
+                                "id":  "SpiderManPavitr",
+                                "traits":  [
+                                               "Hero",
+                                               "City",
+                                               "Bio",
+                                               "Skill",
+                                               "Brawler",
+                                               "SpiderVerse",
+                                               "SpiderSociety"
+                                           ]
+                            },
+    "Spider-Punk":  {
+                        "id":  "SpiderPunk",
+                        "traits":  [
+                                       "Hero",
+                                       "City",
+                                       "Bio",
+                                       "Brawler",
+                                       "SpiderVerse",
+                                       "WebWarrior"
+                                   ]
+                    },
+    "Spider-Slayer":  {
+                          "id":  "SpiderSlayer",
+                          "traits":  [
+                                         "Villain",
+                                         "City",
+                                         "Tech",
+                                         "Blaster",
+                                         "SpiderVerse",
+                                         "SuperiorSix",
+                                         "SinisterSix"
+                                     ]
+                      },
+    "Spider-Weaver":  {
+                          "id":  "SpiderWeaver",
+                          "traits":  [
+                                         "Hero",
+                                         "Global",
+                                         "Mystic",
+                                         "Protector",
+                                         "SpiderVerse",
+                                         "TangledWeb"
+                                     ]
+                      },
+    "Spider-Woman":  {
+                         "id":  "SpiderWoman",
+                         "traits":  [
+                                        "Hero",
+                                        "City",
+                                        "Bio",
+                                        "Blaster",
+                                        "SpiderVerse",
+                                        "AForce"
+                                    ]
+                     },
+    "Squirrel Girl":  {
+                          "id":  "SquirrelGirl",
+                          "traits":  [
+                                         "Hero",
+                                         "City",
+                                         "Bio",
+                                         "Support",
+                                         "YoungAvenger",
+                                         "Retcon"
+                                     ]
+                      },
+    "Starbrand":  {
+                      "id":  "StarBrand",
+                      "traits":  [
+                                     "Hero",
+                                     "Global",
+                                     "Mystic",
+                                     "Brawler",
+                                     "OutOfTime"
+                                 ]
+                  },
+    "Star-Lord":  {
+                      "id":  "StarLord",
+                      "traits":  [
+                                     "Hero",
+                                     "Cosmic",
+                                     "Tech",
+                                     "Controller",
+                                     "GotG",
+                                     "GalacticCouncil",
+                                     "Legendary"
+                                 ]
+                  },
+    "Star-Lord (Annihilation)":  {
+                                     "id":  "StarLord_Annihilation",
+                                     "traits":  [
+                                                    "Hero",
+                                                    "Cosmic",
+                                                    "Skill",
+                                                    "Brawler",
+                                                    "GotG",
+                                                    "Knowhere"
+                                                ]
+                                 },
+    "Stature":  {
+                    "id":  "Stature",
+                    "traits":  [
+                                   "Hero",
+                                   "Global",
+                                   "Bio",
+                                   "Protector",
+                                   "PymTech"
+                               ]
+                },
+    "Steel Serpent":  {
+                          "id":  "SteelSerpent",
+                          "traits":  [
+                                         "Villain",
+                                         "Global",
+                                         "Mystic",
+                                         "Controller",
+                                         "ImmortalWeapon"
+                                     ]
+                      },
+    "Storm":  {
+                  "id":  "Storm",
+                  "traits":  [
+                                 "Hero",
+                                 "Global",
+                                 "Mutant",
+                                 "Controller",
+                                 "Uncanny",
+                                 "ImmortalXMen",
+                                 "UncannyAvenger"
+                             ]
+              },
+    "Strange (Heartless)":  {
+                                "id":  "StrangeSupreme",
+                                "traits":  [
+                                               "Villain",
+                                               "Cosmic",
+                                               "Mystic",
+                                               "Blaster",
+                                               "Darkhold",
+                                               "Brimstone"
+                                           ]
+                            },
+    "Stryfe":  {
+                   "id":  "Stryfe",
+                   "traits":  [
+                                  "Villain",
+                                  "Global",
+                                  "Mutant",
+                                  "Protector",
+                                  "Marauders"
+                              ]
+               },
+    "Sunfire":  {
+                    "id":  "Sunfire",
+                    "traits":  [
+                                   "Hero",
+                                   "Global",
+                                   "Mutant",
+                                   "Blaster",
+                                   "Unlimited",
+                                   "AlphaFlight"
+                               ]
+                },
+    "Sunspot":  {
+                    "id":  "Sunspot",
+                    "traits":  [
+                                   "Hero",
+                                   "Global",
+                                   "Mutant",
+                                   "Blaster",
+                                   "XTreme",
+                                   "NewMutant"
+                               ]
+                },
+    "Superior Spider-Man":  {
+                                "id":  "SuperiorSpiderMan",
+                                "traits":  [
+                                               "Villain",
+                                               "City",
+                                               "Tech",
+                                               "Support",
+                                               "SpiderVerse",
+                                               "SinisterSix",
+                                               "InsidiousSix",
+                                               "SuperiorSix"
+                                           ]
+                            },
+    "Super Skrull":  {
+                         "id":  "SuperSkrull",
+                         "traits":  [
+                                        "Villain",
+                                        "Cosmic",
+                                        "Bio",
+                                        "Brawler",
+                                        "Mythic",
+                                        "DARK_PROMOTION"
+                                    ]
+                     },
+    "Swarm":  {
+                  "id":  "Swarm",
+                  "traits":  [
+                                 "Villain",
+                                 "City",
+                                 "Bio",
+                                 "Controller",
+                                 "SpiderVerse",
+                                 "SinisterSix",
+                                 "Infestation"
+                             ]
+              },
+    "Sword Master":  {
+                         "id":  "SwordMaster",
+                         "traits":  [
+                                        "Hero",
+                                        "Global",
+                                        "Mystic",
+                                        "Brawler",
+                                        "ImmortalWeapon",
+                                        "MightyAvenger"
+                                    ]
+                     },
+    "Kestrel":  {
+                    "id":  "Sybil",
+                    "traits":  [
+                                   "Hero",
+                                   "Cosmic",
+                                   "Tech",
+                                   "Skill",
+                                   "Blaster",
+                                   "Pegasus",
+                                   "Mythic"
+                               ]
+                },
+    "Sylvie":  {
+                   "id":  "Sylvie",
+                   "traits":  [
+                                  "Villain",
+                                  "Cosmic",
+                                  "Mystic",
+                                  "Controller",
+                                  "Bifrost",
+                                  "Asgardian",
+                                  "Shadow Conclave"
+                              ]
+               },
+    "Void Knight":  {
+                        "id":  "SymbioteSilverSurfer",
+                        "traits":  [
+                                       "Hero",
+                                       "Cosmic",
+                                       "Bio",
+                                       "Support",
+                                       "SpiderVerse",
+                                       "Symbiote",
+                                       "HiveMind"
+                                   ]
+                    },
+    "Spider-Man (Symbiote)":  {
+                                  "id":  "SymbioteSpiderMan",
+                                  "traits":  [
+                                                 "Hero",
+                                                 "City",
+                                                 "Bio",
+                                                 "Brawler",
+                                                 "SpiderVerse",
+                                                 "Symbiote"
+                                             ]
+                              },
+    "Taskmaster":  {
+                       "id":  "Taskmaster",
+                       "traits":  [
+                                      "Villain",
+                                      "Global",
+                                      "Bio",
+                                      "Skill",
+                                      "Controller",
+                                      "Mercenary",
+                                      "Underworld",
+                                      "Thunderbolt"
+                                  ]
+                   },
+    "Star-Lord (T\u0027Challa)":  {
+                                      "id":  "TChalla",
+                                      "traits":  [
+                                                     "Hero",
+                                                     "Cosmic",
+                                                     "Tech",
+                                                     "Blaster",
+                                                     "Ravager"
+                                                 ]
+                                  },
+    "Thanos":  {
+                   "id":  "Thanos",
+                   "traits":  [
+                                  "Villain",
+                                  "Cosmic",
+                                  "Mystic",
+                                  "Protector",
+                                  "Black Order",
+                                  "Shadow Conclave",
+                                  "Best Villain Buddies"
+                              ]
+               },
+    "Thanos (Endgame)":  {
+                             "id":  "ThanosEndgame",
+                             "traits":  [
+                                            "Villain",
+                                            "Cosmic",
+                                            "Skill",
+                                            "Brawler",
+                                            "Annihilator"
+                                        ]
+                         },
+    "The Hood":  {
+                     "id":  "TheHood",
+                     "traits":  [
+                                    "Villain",
+                                    "Global",
+                                    "Mystic",
+                                    "Blaster",
+                                    "Accursed"
+                                ]
+                 },
+    "The Leader":  {
+                       "id":  "TheLeader",
+                       "traits":  [
+                                      "Villain",
+                                      "Global",
+                                      "Support",
+                                      "Bio",
+                                      "Cabal",
+                                      "Gamma"
+                                  ]
+                   },
+    "The Thing":  {
+                      "id":  "Thing",
+                      "traits":  [
+                                     "Hero",
+                                     "Cosmic",
+                                     "Bio",
+                                     "Brawler",
+                                     "FantasticFourMCU",
+                                     "NewAvenger"
+                                 ]
+                  },
+    "Thor":  {
+                 "id":  "Thor",
+                 "traits":  [
+                                "Hero",
+                                "Cosmic",
+                                "Mystic",
+                                "Blaster",
+                                "Asgard",
+                                "Wave1Avenger"
+                            ]
+             },
+    "Thor (Infinity War)":  {
+                                "id":  "Thor_InfinityWar",
+                                "traits":  [
+                                               "Hero",
+                                               "Cosmic",
+                                               "Mystic",
+                                               "Brawler",
+                                               "Avenger",
+                                               "Asgard",
+                                               "Knowhere"
+                                           ]
+                            },
+    "Thunderstrike":  {
+                          "id":  "Thunderstrike",
+                          "traits":  [
+                                         "Hero",
+                                         "Global",
+                                         "Mystic",
+                                         "Support",
+                                         "Asgard",
+                                         "GalacticCouncil",
+                                         "Legendary"
+                                     ]
+                      },
+    "Tigra":  {
+                  "id":  "Tigra",
+                  "traits":  [
+                                 "Hero",
+                                 "Global",
+                                 "Bio",
+                                 "Protector",
+                                 "NewAvenger"
+                             ]
+              },
+    "Titania":  {
+                    "id":  "Titania",
+                    "traits":  [
+                                   "Villain",
+                                   "Global",
+                                   "Bio",
+                                   "Brawler",
+                                   "MastersOfEvil"
+                               ]
+                },
+    "Toad":  {
+                 "id":  "Toad",
+                 "traits":  [
+                                "Villain",
+                                "Global",
+                                "Mutant",
+                                "Controller",
+                                "Brotherhood"
+                            ]
+             },
+    "Green Goblin":  {
+                         "id":  "UltGreenGoblin",
+                         "traits":  [
+                                        "Villain",
+                                        "City",
+                                        "Bio",
+                                        "Blaster",
+                                        "SpiderVerse",
+                                        "SinisterSix",
+                                        "Underworld"
+                                    ]
+                     },
+    "Ultimus":  {
+                    "id":  "Ultimus",
+                    "traits":  [
+                                   "Villain",
+                                   "Cosmic",
+                                   "Mystic",
+                                   "Brawler",
+                                   "Kree",
+                                   "Mythic",
+                                   "Annihilator",
+                                   "DARK_PROMOTION"
+                               ]
+                },
+    "Ultron":  {
+                   "id":  "Ultron",
+                   "traits":  [
+                                  "Villain",
+                                  "Global",
+                                  "Tech",
+                                  "Blaster",
+                                  "Ultron",
+                                  "MastersOfEvil",
+                                  "Mythic",
+                                  "DARK_PROMOTION"
+                              ]
+               },
+    "Spider-Man (Miles)":  {
+                               "id":  "UltSpiderMan",
+                               "traits":  [
+                                              "Hero",
+                                              "City",
+                                              "Bio",
+                                              "Brawler",
+                                              "SpiderVerse",
+                                              "YoungAvenger",
+                                              "WebWarrior",
+                                              "Champion"
+                                          ]
+                           },
+    "Union Jack":  {
+                       "id":  "UnionJack",
+                       "traits":  [
+                                      "Hero",
+                                      "Global",
+                                      "Skill",
+                                      "Blaster",
+                                      "Invader"
+                                  ]
+                   },
+    "Ursa Major":  {
+                       "id":  "UrsaMajor",
+                       "traits":  [
+                                      "Villain",
+                                      "Global",
+                                      "Mutant",
+                                      "Protector",
+                                      "WinterGuard"
+                                  ]
+                   },
+    "U.S. Agent":  {
+                       "id":  "USAgent",
+                       "traits":  [
+                                      "Villain",
+                                      "Global",
+                                      "Bio",
+                                      "Controller",
+                                      "Rebirth"
+                                  ]
+                   },
+    "Vahl":  {
+                 "id":  "Vahl",
+                 "traits":  [
+                                "Hero",
+                                "Cosmic",
+                                "Mystic",
+                                "Brawler",
+                                "Bifrost",
+                                "Asgard"
+                            ]
+             },
+    "Valkyrie":  {
+                     "id":  "Valkyrie",
+                     "traits":  [
+                                    "Hero",
+                                    "Cosmic",
+                                    "Skill",
+                                    "Brawler",
+                                    "Asgard"
+                                ]
+                 },
+    "Venom":  {
+                  "id":  "Venom",
+                  "traits":  [
+                                 "Villain",
+                                 "City",
+                                 "Bio",
+                                 "Controller",
+                                 "SpiderVerse",
+                                 "Symbiote",
+                                 "HiveMind"
+                             ]
+              },
+    "Victoria Hand":  {
+                          "id":  "VictoriaHand",
+                          "traits":  [
+                                         "Hero",
+                                         "Global",
+                                         "Bio",
+                                         "Tech",
+                                         "Support",
+                                         "Shield",
+                                         "Thunderbolt"
+                                     ]
+                      },
+    "Vision":  {
+                   "id":  "Vision",
+                   "traits":  [
+                                  "Hero",
+                                  "Global",
+                                  "Tech",
+                                  "Controller",
+                                  "BionicAvenger",
+                                  "MightyAvenger"
+                              ]
+               },
+    "Viv Vision":  {
+                       "id":  "VivVision",
+                       "traits":  [
+                                      "Hero",
+                                      "Global",
+                                      "Tech",
+                                      "Support",
+                                      "BionicAvenger"
+                                  ]
+                   },
+    "Vulture":  {
+                    "id":  "Vulture",
+                    "traits":  [
+                                   "Villain",
+                                   "City",
+                                   "Tech",
+                                   "Brawler",
+                                   "SpiderVerse",
+                                   "SinisterSix"
+                               ]
+                },
+    "Warlock":  {
+                    "id":  "Warlock",
+                    "traits":  [
+                                   "Hero",
+                                   "Cosmic",
+                                   "Tech",
+                                   "Controller",
+                                   "Xmen",
+                                   "NewMutant"
+                               ]
+                },
+    "War Machine":  {
+                        "id":  "WarMachine",
+                        "traits":  [
+                                       "Hero",
+                                       "Global",
+                                       "Tech",
+                                       "Blaster",
+                                       "Avenger",
+                                       "Military",
+                                       "PowerArmor",
+                                       "Liberty"
+                                   ]
+                    },
+    "Wasp":  {
+                 "id":  "Wasp",
+                 "traits":  [
+                                "Hero",
+                                "Global",
+                                "Tech",
+                                "Blaster",
+                                "PymTech",
+                                "AbsoluteAForce"
+                            ]
+             },
+    "White Tiger":  {
+                        "id":  "WhiteTiger",
+                        "traits":  [
+                                       "Hero",
+                                       "City",
+                                       "Mystic",
+                                       "Brawler",
+                                       "Shadowland"
+                                   ]
+                    },
+    "Winter Soldier":  {
+                           "id":  "WinterSoldier",
+                           "traits":  [
+                                          "Villain",
+                                          "Global",
+                                          "Bio",
+                                          "Blaster",
+                                          "Hydra",
+                                          "Military",
+                                          "Rebirth"
+                                      ]
+                       },
+    "Wolfsbane":  {
+                      "id":  "Wolfsbane",
+                      "traits":  [
+                                     "Hero",
+                                     "Global",
+                                     "Mutant",
+                                     "Brawler",
+                                     "Xmen",
+                                     "NewMutant"
+                                 ]
+                  },
+    "Wolverine":  {
+                      "id":  "Wolverine",
+                      "traits":  [
+                                     "Hero",
+                                     "Global",
+                                     "Mutant",
+                                     "Brawler",
+                                     "Uncanny",
+                                     "WeaponX",
+                                     "AlphaFlight"
+                                 ]
+                  },
+    "Wong":  {
+                 "id":  "Wong",
+                 "traits":  [
+                                "Hero",
+                                "Global",
+                                "Mystic",
+                                "Protector",
+                                "Darkhold"
+                            ]
+             },
+    "X-23":  {
+                 "id":  "X23",
+                 "traits":  [
+                                "Hero",
+                                "Global",
+                                "Mutant",
+                                "Brawler",
+                                "Xforce",
+                                "Xmen",
+                                "WeaponX"
+                            ]
+             },
+    "Professor Xavier":  {
+                             "id":  "Xavier",
+                             "traits":  [
+                                            "Hero",
+                                            "Global",
+                                            "Mutant",
+                                            "Controller",
+                                            "Mythic",
+                                            "Xmen"
+                                        ]
+                         },
+    "Yelena Belova":  {
+                          "id":  "Yelena",
+                          "traits":  [
+                                         "Hero",
+                                         "Global",
+                                         "Skill",
+                                         "Blaster",
+                                         "Military",
+                                         "WinterGuard"
+                                     ]
+                      },
+    "Yellowjacket":  {
+                         "id":  "Yellowjacket",
+                         "traits":  [
+                                        "Villain",
+                                        "Global",
+                                        "Tech",
+                                        "Blaster",
+                                        "PymTech",
+                                        "Infestation"
+                                    ]
+                     },
+    "Yondu":  {
+                  "id":  "Yondu",
+                  "traits":  [
+                                 "Villain",
+                                 "Cosmic",
+                                 "Mystic",
+                                 "Support",
+                                 "Ravager"
+                             ]
+              },
+    "Yo-Yo":  {
+                  "id":  "YoYo",
+                  "traits":  [
+                                 "Hero",
+                                 "Global",
+                                 "Bio",
+                                 "Protector",
+                                 "Shield",
+                                 "Inhuman",
+                                 "SecretWarrior"
+                             ]
+              },
+    "Baron Zemo":  {
+                       "id":  "Zemo",
+                       "traits":  [
+                                      "Villain",
+                                      "Global",
+                                      "Skill",
+                                      "Controller",
+                                      "Hydra"
+                                  ]
+                   },
+    "Iron Man (Zombie)":  {
+                              "id":  "ZombieIronMan",
+                              "traits":  [
+                                             "Villain",
+                                             "Global",
+                                             "Bio",
+                                             "Brawler",
+                                             "Undying",
+                                             "Epic",
+                                             "DARK_PROMOTION"
+                                         ]
+                          },
+    "Juggernaut (Zombie)":  {
+                                "id":  "ZombieJuggernaut",
+                                "traits":  [
+                                               "Villain",
+                                               "Global",
+                                               "Bio",
+                                               "Protector",
+                                               "Undying",
+                                               "Epic",
+                                               "DARK_PROMOTION"
+                                           ]
+                            },
+    "Kestrel (Zombie)":  {
+                             "id":  "ZombieKestrel",
+                             "traits":  [
+                                            "Villain",
+                                            "Global",
+                                            "Bio",
+                                            "Tech",
+                                            "Controller",
+                                            "Undying",
+                                            "Epic"
+                                        ]
+                         },
+    "Scarlet Witch (Zombie)":  {
+                                   "id":  "ZombieScarletWitch",
+                                   "traits":  [
+                                                  "Villain",
+                                                  "Global",
+                                                  "Bio",
+                                                  "Mystic",
+                                                  "Support",
+                                                  "Undying",
+                                                  "Epic",
+                                                  "DARK_PROMOTION"
+                                              ]
+                               },
+    "Executioner":  {
+                        "id":  "Executioner",
+                        "traits":  [
+                                       "Villain",
+                                       "Cosmic",
+                                       "Skill",
+                                       "Brawler",
+                                       "Asgardian",
+                                       "Shadow Conclave"
+                                   ]
+                    },
+    "High Evolutionary":  {
+                              "id":  "HighEvolutionary",
+                              "traits":  [
+                                             "Villain",
+                                             "Cosmic",
+                                             "Tech",
+                                             "Support",
+                                             "Shadow Conclave"
+                                         ]
+                          },
+    "Malekith":  {
+                     "id":  "Malekith",
+                     "traits":  [
+                                    "Villain",
+                                    "Cosmic",
+                                    "Bio",
+                                    "Controller",
+                                    "Shadow Conclave"
+                                ]
+                 },
+    "Thanos (Empowered)":  {
+                               "id":  "ThanosEmpowered",
+                               "traits":  [
+                                              "Villain",
+                                              "Cosmic",
+                                              "Mystic",
+                                              "Protector",
+                                              "Black Order",
+                                              "Shadow Conclave",
+                                              "Best Villain Buddies"
+                                          ]
+                           }
+}
